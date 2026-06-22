@@ -5,32 +5,24 @@ This section covers instructions to setup the pipeline for this project on a new
 
 ## System requirements
 
-- The CPU should be 64-bit (x86_64) architecture (amd64)
-- Ubuntu 22.04 LTS (clean install with full desktop version)
-- Internet connectivity (wired or wireless)
-- Bluetooth 5.0 or higher (BLE required)
-- Sudo access to the machine
+The CPU should be 64-bit (x86_64) architecture (amd64). The system should have Ubuntu 22.04 LTS cleanly installed with full desktop version. The system should be capable of connecting to the internet (either wired or wireless). The system must support Bluetooth 5.0 or higher (BLE required). Administrator or **sudo** access to the system must be provided.
 
 ## Prerequisites
 
-- Check if git is installed: `sudo apt install git`
-- Python 3.7 and above: `python3 --version`
-- Check if pip is installed: `sudo apt install python3-pip`
-- Check if CMake is installed: `sudo apt install cmake`
-- Check if ROS 2 Humble installed: `echo $ROS_DISTRO`
-- Configure the GIT identity as our server requires it!
-
+Before starting, ensure that the *python* version installed is 3.7 or higher. 
 ```
-git config --global user.name "Your Full Name"
-git config --global user.email "your_email@example.com"
+python3 --version
 ```
-- Verify the configuration: `git config --global –list`
-
-## SSH setup ([documentation](https://docs.gitlab.com/user/ssh/))
-
-- Generate SSH key for gitlab
-- Print the public key and copy it on the gitlab ssh settings
-- Check it using: `ssh -T git@git.inf.h-brs.de`
+ROS2 Humble, pip and CMake must also be installed. The instructions to install ROS2 Humble is on the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
+```
+# Check if ROS2 Humble is installed
+echo $ROS_DISTRO
+```
+To install pip and CMake, run the following commands in the terminal:
+```
+sudo apt install python3-pip
+sudo apt install cmake
+```
 
 ## Sensor Dependencies
 
@@ -51,7 +43,7 @@ chmod +x sensor_dependencies.sh
 - Activating the environment: `source zat_venv/bin/activate`
 - The new virtual enviroment would not have pip: `pip install --upgrade pip` -->
 
-To know more about the sensors supported by the project pipeline, refer to Section III: Sensors.
+To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>**. There are detailed instructions on installing the sensor-specific dependencies in **<< link to Section IV: ZAT Pipeline >>**.
 
 <!-- 
 ## Clone Repository (ZAT-Launcher [readme](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launcher/-/blob/main/README.md?ref_type=heads))
