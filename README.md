@@ -31,6 +31,8 @@ Make sure:
 2. Run hugo server from the root of the repo, not inside the theme folder
 
 **So a good sanity check command to tell them to run first:
-bashhugo version**
-
+bash**
+```
+hugo version
+```
 should say "hugo extended" somewhere in the output
