@@ -26,6 +26,9 @@ sudo apt install hugo
 hugo server
 ```
 
+Make sure:
+1. You need Hugo extended version (the book theme requires it — regular Hugo won't work)
+2. Run hugo server from the root of the repo, not inside the theme folder
 
 **So a good sanity check command to tell them to run first:
 bashhugo version**
