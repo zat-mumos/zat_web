@@ -22,4 +22,12 @@ sudo apt install hugo
 ```
 
 # 4. Serve locally
+```
 hugo server
+```
+
+
+**So a good sanity check command to tell them to run first:
+bashhugo version**
+
+should say "hugo extended" somewhere in the output
