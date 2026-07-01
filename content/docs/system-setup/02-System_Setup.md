@@ -24,7 +24,7 @@ sudo apt install python3-pip
 sudo apt install cmake
 ```
 
-## Sensor Dependencies
+<!-- ## Sensor Dependencies
 
 These are the steps for installing all the sensor dependencies:
 
@@ -32,9 +32,9 @@ These are the steps for installing all the sensor dependencies:
 cd src/consor/Sensors
 chmod +x sensor_dependencies.sh
 ./sensor_dependencies.sh
-```
+``` -->
 
-(_Do not give sudo access to the shell scripts!_)
+<!-- (_Do not give sudo access to the shell scripts!_) -->
 
 
 <!-- ## Python Virtual Environment
