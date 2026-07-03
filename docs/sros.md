@@ -20,13 +20,13 @@ All specified nodes are now running in secure mode. To test the security feature
 
 ## Enable SROS step by step
 
-- Install required dependencies
+- Install required packages
 ``` 
 sudo apt update
 sudo apt install libssl-dev
 ```
 
-- Enable security features in the default RMW layer (FastRPTS)
+- Enable security features in the default ROS Middleware Interface (RMW) layer:
 ```
 colcon build --symlink-install --cmake-args -DSECURITY=ON --packages-select fastrtps rmw_fastrtps_cpp rmw_fastrtps_dynamic_cpp rmw_fastrtps_shared_cpp
 ```
