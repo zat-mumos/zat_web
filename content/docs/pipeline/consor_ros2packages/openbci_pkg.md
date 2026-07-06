@@ -26,10 +26,10 @@ The custom ROS messages required by the *openbci_pkg* are contained in the [zat_
 
 #### 2.2.2.4. Installation
 
-**brainflow** can be installed using *pip*. 
-    ```
-    python -m pip install brainflow
-    ```
+**brainflow** can be installed using *pip*.
+```
+python -m pip install brainflow
+```
 
 #### 2.2.2.5. Usage
 

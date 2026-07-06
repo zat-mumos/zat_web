@@ -35,9 +35,9 @@ The **eSense for ZAT** application must be installed on the Android device.
 #### 2.2.1.4. Installation
 
 **pylsl** can be installed using *pip*.
-    ```
-    pip install pylsl
-    ```
+```
+pip install pylsl
+```
 
 **liblsl** can be installed either using a conda installation or using the source file.
 
@@ -180,7 +180,7 @@ This application requires microphone permissions. A dialog box is prompted askin
 
 <img src="../../../../images/Application9.jpg" alt="eSense application" width="50%">
 
-Allow permissions. If the permissions are not allowed them on clicking 'Start Sampling', the error 'Permission required: RECORD_AUDIO' will be shown. 
+Allow permissions. If the permissions are not allowed then on clicking 'Start Sampling', the error 'Permission required: RECORD_AUDIO' will be shown. 
 <br>
 Once the permissions are granted, click 'Start Sampling' again to start sampling the data, if not already started.
 
@@ -193,7 +193,15 @@ Once the sampling stops, the message "LSL Streaming Stopped" is shown in the app
 <img src="../../../../images/Application7.jpg" alt="eSense application" width="50%">
 
 
-To test if the Android application works as expected, set a sampling rate of 1 or 2 Hz (for simplicity). Set the sensor type to a connected sensor. If no sensor is connected, select sensor type to a simulator for example: tempSimulator. Sample the data by clicking on start sampling. If the application prompts a dialog box to allow permission, allow them. If the sampling has still not started, click on start sampling again. To stop sampling the data, click on stop sampling.
+<br>
+
+To test if the Android application works as expected, 
+- Set a sampling rate of 1 or 2 Hz (for simplicity).
+- Set the sensor type to a connected sensor. If no sensor is connected, select sensor type to a simulator for example: tempSimulator. 
+- Sample the data by clicking on start sampling. If the application prompts a dialog box to allow permission, allow them. If the sampling has still not started, click on start sampling again. 
+- To stop sampling the data, click on stop sampling.
+
+<br>
 
 > [!NOTE]
 >

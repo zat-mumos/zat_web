@@ -16,7 +16,7 @@ The EmotiBit sensors provide data from the following streams:
 
 #### 2.2.2.1. Hardware Setup
 
-The SensorKoffer communicates with the EmotiBit sensors using BrainFlow. The data acquired is then published to ROS2 topics. 
+The SensorKoffer communicates with the EmotiBit sensors using [BrainFlow](https://brainflow.org/). BrainFlow is a library that provides an interface for obtaining data from the sensors. The data acquired is then published to ROS2 topics. 
 
 
 #### 2.2.2.2. Requirements & Dependencies
@@ -34,10 +34,10 @@ The custom ROS messages required by the *emotibit_sdk* are contained in the [zat
 
 #### 2.2.2.4. Installation
 
-**brainflow** can be installed using *pip*. 
-    ```
-    python -m pip install brainflow
-    ```
+**brainflow** can be installed using *pip*.
+```
+python -m pip install brainflow
+```
 
 #### 2.2.2.5. Usage
 
