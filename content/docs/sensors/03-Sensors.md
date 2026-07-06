@@ -62,7 +62,7 @@ The electrodes can be placed as shown in diagrams below. This information is als
 
 #### 1.1.2. Temperature Sensor
 
-The eSense temperature sensor measures the skin temperature. The unit of measurement is degree Celsius (<sup>o</sup>C). More information about this sensor can be found on [this webpage](https://help.mindfield.de/en/temperature-manual#Skin%20temperature%20in%20general)
+The eSense temperature sensor measures the skin temperature. The unit of measurement is degree Celsius (<sup>o</sup>C). More information about this sensor can be found in [section: Skin temperature in general](https://help.mindfield.de/en/temperature-manual#Skin%20temperature%20in%20general) in the eSense Temperature Manual webpage.
 
 ##### Components
 
