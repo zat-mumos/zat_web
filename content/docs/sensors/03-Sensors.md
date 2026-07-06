@@ -94,7 +94,7 @@ Another way to place the sensor is to attach it using a medical tape. This infor
 
 #### 1.1.3. Respiration Sensor
 
-This sensor measures respiration. When breathing, our abdomen and chest rise and fall. The respiration sensor is to be fitted around the chest with a belt. So when we breathe, this belt will stretch. This is used to measure respiration. The unit of measurement is Respiration Amplitude (RA). More information about respiration can be found in [section: General Information about Breathing and Breathing Training](https://help.mindfield.de/en/respiration-manual#General%20Information%20about%20Breathing%20and%20Breathing%20Training) and respiration sensor can be found in [section: Introduction to eSense Respiration](https://help.mindfield.de/en/respiration-manual#Introduction%20to%20eSense%20Respiration) on the eSense Respiration Manual webpage.
+The respiration sensor is to be fitted around the chest with a belt. When breathing, our abdomen and chest rise and fall. So when we breathe, this belt will also stretch. This is used to measure respiration. The unit of measurement is Respiration Amplitude (RA). More information about respiration can be found in [section: General Information about Breathing and Breathing Training](https://help.mindfield.de/en/respiration-manual#General%20Information%20about%20Breathing%20and%20Breathing%20Training) and respiration sensor can be found in [section: Introduction to eSense Respiration](https://help.mindfield.de/en/respiration-manual#Introduction%20to%20eSense%20Respiration) on the eSense Respiration Manual webpage.
 
 ##### Components
 
@@ -120,7 +120,7 @@ To know more about this setup, refer to **<< link to Section 04 - ZAT-Pipeline >
 
 ## 3. EmotiBit Sensor
 
-The [EmotiBit sensors](https://www.emotibit.com/) are a wearable sensor module that is capable of collecting emotional, psychological and movement data. In the sensorkoffer, we use [BrainFlow](https://brainflow.org/) to communicate with the sensor and collect data. The following modality data can be obtained from the sensor with this setup:
+The [EmotiBit sensors](https://www.emotibit.com/) are a wearable sensor module that is capable of collecting emotional, psychological and movement data. In the sensorkoffer, we use [BrainFlow](https://brainflow.org/) to communicate with the sensor and collect data. The following modalities can be obtained from the sensor with this setup:
 - Accelerometer
 - Gyroscope
 - Magnetometer
@@ -152,9 +152,8 @@ Refer to the EmotiBit documentation page: [Getting Started with EmotiBit](https:
 
 Once the EmotiBit sensor is setup, the following steps can be used to start the EmotiBit sensor.
 
-1. The EmotiBit sensor can be connected using the battery to the sensor. It can also be connected using the USB cable which can be connected to the sensor and the laptop.
-2. Once the sensor turns on, on its left side, a BLUE light will turn on. 
-Wait for the BLUE light to start blinking.
+1. The EmotiBit sensor can be switched ON using a battery. This can also be done with the help of a USB cable, one end of which can be plugged to the sensor and the other end to the laptop.
+2. Once the sensor turns on, on its left side, a BLUE light will turn on. Wait for the BLUE light to start blinking.
 3. Once the BLUE light is blinking, it means that the sensor was able to find and connect to an available WiFi network.
 4. If the BLUE light does not blink and is steady on starting the sensors, there could be different reasons (have a look at section A on [EmotiBit support](https://help.emotibit.com/support/solutions/articles/51000440124-help-i-m-having-trouble-connecting-to-emotibit-)) page.
 
@@ -167,7 +166,7 @@ To know more about this setup, refer to **<< link to Section 04 - ZAT-Pipeline >
 
 ## 4. OpenBCI Sensor
 
-[OpenBCI](https://openbci.com/) is an open source platform that provides tools for brain-computer interfacing. In the sensorkoffer, we utilise [BrainFlow](https://brainflow.org/) to communicate with the sensor and collect data. The following modality data can be obtained from the sensor with this setup:
+[OpenBCI](https://openbci.com/) is an open source platform that provides tools for brain-computer interfacing. In the sensorkoffer, we utilise [BrainFlow](https://brainflow.org/) to communicate with the sensor and collect data. The following modalities can be obtained from the sensor with this setup:
 - EEG
 - ECG
 - EMG
