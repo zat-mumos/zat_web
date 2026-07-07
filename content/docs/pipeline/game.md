@@ -2,7 +2,7 @@
 
 # 3. Language Learning Game
 
-The Language Learning Game is part of the ZAT repository  and is designed to help users learn German through gameplay with the QT Robot. The game presents learners with multiple choise questions allowing them to test their language skills and get feedback from the QT robot. 
+The Language Learning Game is part of the ZAT repository  and is designed to help users learn German through gameplay with the QT Robot. The game presents learners with multiple choice questions allowing them to test their language skills and get feedback from the QT robot. 
 
 The section below outlines the steps required to set up and run the Language Learning Game pipeline.
 
@@ -27,9 +27,7 @@ ROS 2 Humble serves as the middleware for communication between the different co
 
 ##### 3.1.1.2 zat_ros2_msgs Installation
 
-`zat_ros2_msgs` contains the custom ROS 2 message definitions used by the Language Learning Game. Clone and build this repository in your ROS 2 workspace before running the game (Also avilable in the release):
-
-- [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs)
+[zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) contains the custom ROS 2 message definitions used by the Language Learning Game. Clone and build this repository in your ROS 2 workspace before running the game (Avilable in the release).
 
 ##### 3.1.1.3 npm Installation
 

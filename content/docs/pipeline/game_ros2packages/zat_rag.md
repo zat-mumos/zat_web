@@ -8,32 +8,40 @@ This package includes Retrieval-Augmented Generation for language learning scena
  - ROS2 Humble
  - zat_ros2_msgs
 
- To install the ROS2 Humble dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install `zat_ros2_msgs` follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
+ To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
 
- #### 3.2.3.2 Python dependencies
 
-To install the python dependencies of the package run the command bellow
+ #### 3.2.3.2. Tested Environment
+
+- Ubuntu 22.04 + ROS2 Humble
+- Python 3.8 or higher
+
+#### 3.2.3.3 Installation
+
+The installation steps are mentioned below. Use **BASH** shell to execute this commands.If the *src* folder does not exist, create one with the step bellow and navigate to it.
+```
+# create src in the workspace
+
+mkdir -p zat_ws/src
+``` 
+
+```
+# go to the src folder
+cd zat_ws/src
+```
+Copy or move the **zat_rag** package from the downloaded release into the src directory.
+<br>
+The **zat_rag** package requires additional Python dependencies. Install them by running the following command:
+
 ```
 cd zat_ws/src/zat_rag
 pip install -r requirements.txt
 
 ```
+#### 3.2.3.4. Build and source the workspace
 
- #### 3.2.3.3. Tested Environment
+Once the **zat_rag** package has been added to the src directory and the dependencies has been installed, build the workspace and source the environment:
 
-- Ubuntu 22.04 + ROS2 Humble
-- Python 3.8 or higher
-
-#### 3.2.3.4 Installation
-
-To clone the repository
-
-```
-# go to src in the workspace
-cd zat_ws/src
-# git clone the repository in src folder (if not already done)
-git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_rag.git
-```
 ```
 To build and source the workspace
 

@@ -2,39 +2,42 @@
 
 ### 3.2.5. [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
 
-`zat_servers` is a ROS 2 package includes the servers and proxies used in this pipeline. 
+**zat_servers** is a ROS 2 package includes the servers and proxies used in this pipeline. 
 This package includes:
-1. zat_http_server: A flask web server
-2. zat_bridge: This package creates a bridge between ROS1 and ROS2 using a MQTT broker.
-3. zat_proxy: A proxy between
+1. **zat_http_server** 
+  - A flask web server
+2. **zat_bridge** 
+  - This package creates a bridge between ROS1 and ROS2 using a MQTT broker.
+3. **zat_proxy** 
+  - A proxy between the flask server and ROS2
 
 ##### 3.2.5.1 Dependencies
 - ROS2 Humble
 - zat_ros2_msgs
 
-To install the ROS2 Humble dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install `zat_ros2_msgs` follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
+To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
 
 
 #### 3.2.5.2 Installation
 
-1. Clone repository
-
-The installation steps are mentioned below. Use **BASH** shell to execute this commands
-
+The installation steps are mentioned below. Use **BASH** shell to execute this commands.If the *src* folder does not exist, create one with the step bellow and navigate to it.
 ```
-# go to src in the workspace
+# create src in the workspace
 
 mkdir -p zat_ws/src
+``` 
+
+```
+# go to the src folder
 cd zat_ws/src
 ```
-```
-# git clone the repository in src folder (if not already done)
-git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git
-```
+Copy or move the **zat_servers** package from the downloaded release into the src directory.
 
-2. To install the http_server dependencies
+The package includes additional dependeincies for the *http_server* node, *zat_bridge* node and *zat_proxy* node. Follow the step bellow to install the requirements:
 
-To install the `http_server` dependencies follow the steps mentioned bellow:
+1. **To install the http_server dependencies**
+
+To install the **http_server** node dependencies follow the steps mentioned bellow:
 
 ```
 cd zat_ws/src/zat_servers/zat_http_server
@@ -45,9 +48,9 @@ zat_http_server
 
 ```
 
-3. To install zat_bridge dependencies
+3. **To install zat_bridge dependencies**
 
-To install the `zat_bridge` dependencies, follow the steps mentioned bellow:
+To install the **zat_bridge** dependencies, follow the steps mentioned bellow:
 
 To install Mosquitto (MQTT) Broker:
 
@@ -60,9 +63,9 @@ To install Paho-MQTT client:
 ```
 pip install paho-mqtt
 ```
-4. To install zat_proxy dependencies
+4. **To install zat_proxy dependencies**
 
-To install `zat_proxy` dependencies follow the steps mentioned below:
+To install **zat_proxy** dependencies follow the steps mentioned below:
 
 
 To install nlohmann-json (JSON for Modern C++):
@@ -85,7 +88,7 @@ To install cpr (C++ Requests: Curl for People):
 
 #### 3.2.5.3 Build and source the workspace
 
-Follow the beloow mentioned steps to build and source the workspace
+Follow the beloow mentioned steps to build and source the workspace after installing all dependenciies.
 
 ```
 # build and source the workspace
