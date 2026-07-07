@@ -12,7 +12,7 @@ All supported sensors have a publisher that publishes the sensor data to specifi
 The Sensorkoffer is tested with [ROS2 Humble](https://docs.ros.org/en/humble/index.html). It can be installed using instructions from the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
 Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) which contains custom ROS messages that are utlilised by consor. 
 
-1. ROS2 Humble ([Installation Instructions]((https://docs.ros.org/en/humble/Installation.html)))
+1. ROS2 Humble ([Installation Instructions](https://docs.ros.org/en/humble/Installation.html))
 2. [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs)
 
 
