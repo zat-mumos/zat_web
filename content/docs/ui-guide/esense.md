@@ -7,7 +7,7 @@ weight: 4
 
 The eSense page displays live **temperature data** from the eSense earable sensor. It connects to a single device and plots a real-time temperature graph.
 
-{{< figure src="/images/EsensePanel.jpg" alt="Esense Panel" >}}
+{{< figure src="/images/EsensePanel.png" alt="Esense Panel" >}}
 
 
 ---
@@ -23,7 +23,7 @@ The page contains a single **collapsible Temperature panel** that holds the grap
 The panel plots **skin temperature in degrees Celsius (°C)** over time, sampled from the eSense device worn in the ear.
 
 {{< hint info >}}
- Screenshot placeholder — Close-up of the Temperature graph showing a smooth temperature curve
+{{< figure src="/images/EsenseTemprature.png" alt="Esense Panel" >}}
 {{< /hint >}}
 
 ### Graph Details

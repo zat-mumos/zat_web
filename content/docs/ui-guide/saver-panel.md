@@ -94,7 +94,7 @@ The yellow status bar at the bottom of the panel displays feedback messages from
 | Error | *"Failed to contact backend."* / *"Failed to load topics from backend."* |
 
 {{< hint info >}}
-Screenshot placeholder — Yellow status bar showing a success message after clicking START
+{{< figure src="/images/SaverPanelBottom.png" alt="Yellow Status bar" >}}
 {{< /hint >}}
 
 ---

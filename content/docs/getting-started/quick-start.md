@@ -26,7 +26,7 @@ npm start
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-{{< figure src="/images/HomeScreen.jpg" alt="Home Screen" >}}
+{{< figure src="/images/HomeScreen.png" alt="Home Screen" >}}
 
 
 ## Step 3 — Check Your Sensors
@@ -47,7 +47,7 @@ Navigate to **Saver Panel** from the side menu.
 2. Check the topics you want to record. Leave all boxes unchecked to record **everything**.
 3. Click **Send** to apply your selection.
 
-{{< figure src="/images/SaverPanel.jpg" alt="Saver Panel" >}}
+{{< figure src="/images/SaverPanel.png" alt="Saver Panel" >}}
 
 
 ## Step 5 — Start Recording
