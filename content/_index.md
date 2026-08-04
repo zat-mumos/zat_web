@@ -27,6 +27,9 @@ A real-time sensor monitoring and recording interface.
 - ## [Getting Started](/docs/getting-started/)
   Installation and setup.
 
+- ## [Sensors](/docs/sensors/)
+  More about the Supported Sensors
+
 - ## [UI Guide](/docs/ui-guide/)
   Full interface reference.
 {{% /columns %}}
