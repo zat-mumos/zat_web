@@ -1,4 +1,4 @@
----
+z---
 title: "Sensors"
 weight: 1
 bookCollapseSection: true
@@ -12,6 +12,6 @@ The SensorKoffer supports multiple sensors. This section provides detailed infor
 
 The SensorKoffer currently supports the following sensors:
 1. [eSense](/docs/sensors/esense/#esense-sensor)
-2. Movella
+2. [Movella]((/docs/sensors/movella))
 3. [EmotiBit](/docs/sensors/emotibit/#emotibit-sensor)
 4. [OpenBCI](/docs/sensors/openbci/#openbci-sensor)
