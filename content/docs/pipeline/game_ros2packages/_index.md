@@ -1,3 +1,9 @@
+---
+title: "Game"
+weight: 2
+bookCollapseSection: true
+---
+
 # Game Pipeline
 
 # 3. Language Learning Game
@@ -100,8 +106,9 @@ source install/setup.bash
 ## 3.2. ROS2 packages
 
 The list of ROS2 packagaes used in this pipeline includes:
-1. [zat_games](./game_ros2packages/zat_games.md)
-2. [zat_user_interface](./game_ros2packages/zat_user_interface.md)
-3. [zat_rag](./game_ros2packages/zat_rag.md)
-4. [zat_perception](./game_ros2packages/zat_perception.md)
-5. [zat_servers](./game_ros2packages/zat_servers.md)
+1. [zat_games](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_games.md)
+2. [zat_user_interface](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_user_interface.md)
+3. [zat_rag](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_rag.md)
+4. [zat_perception](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_perception.md)
+5. [zat_servers](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_servers.md)
+6. [zat_user_interface](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_user_interface.md)
