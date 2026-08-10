@@ -1,4 +1,4 @@
-z---
+---
 title: "Sensors"
 weight: 1
 bookCollapseSection: true
