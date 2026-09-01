@@ -21,9 +21,13 @@ Each sensor sends 16 numbers:
 - Gyroscope (x,y,z)
 - Magnetometer(x,y,z)
 
+## System Requirements
+- CPU 64-bit (x86_64) architecture (amd64)
+- Internet connectivity (wired or wireless)
+- Bluetooth 5.0 or higher (BLE required)
 
 ## Hardware Setup
-Our setup consist on connecting the Movella Dot sensors throguh bluetooth to a Next Unit of Computing (NUC) as follows:
+Our setup consist on connecting the Movella Dot sensors throguh bluetooth to the CPU as follows:
 1. Long press each Movella Dot sensor to turn it on. The LED will turn on green for 2 seconds.
 2. Turn on the NUC. If the sensors were previously connected to the NUC, they will automatically try to connect.
 3. Once the sensors are connected to the NUC and ready to use, they will blink green once every 10 seconds.
@@ -33,8 +37,15 @@ Our setup consist on connecting the Movella Dot sensors throguh bluetooth to a N
 
 
 ## Prerequisites
-- Ubuntu 22.04 + ROS2 Humble
+- Ubuntu 22.04 LTS + ROS2 Humble
+- Git installation + Git identity configuration
+
+```
+git config --global user.name "Your Full Name"
+git config --global user.email "your_email@example.com"
+```
 - Python 3.8 or higher
+- CMake installation
 - Movella SDK. This package lets you connect Movella DOT IMU sensors and stream their data (orientation, acceleration, gyroscope, etc.)
 
 ## Dependencies
@@ -47,23 +58,26 @@ The custom ROS messages required by the *movella_xSens_dot* are contained in the
 ### 2. Clone repository
 - Go inside the zat_ws/src
 
-`cd zat_ws/src`
+```cd zat_ws/src```
 
 - Clone the repo:
 
-`git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor.git`
+```git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor.git```
 
 
 ### 3.Install dependencies:
 
 - Navigate to the movella_xsens_dot package directory
-`cd movella_xsens_dot`
+
+```cd movella_xsens_dot```
 
 - Make the movella_dependencies.sh executable
-`chmod +x ./movella_dependencies.sh`
+
+```chmod +x ./movella_dependencies.sh```
 
 - Navigate to the movella_pkg directory
-`cd movella_pkg`
+
+```cd movella_pkg```
 
 - Copy the Movella SDK package here
 
@@ -79,11 +93,11 @@ cd ..
 
 - Go outside the ~/zat_ws and build the movella package
 
-`colcon build --packages-select movella_pkg`
+```colcon build --packages-select movella_pkg```
 
 ### 5. Run the launch file with parameters:
 
-`ros2 launch movella_pkg movella_launch`
+```ros2 launch movella_pkg movella_launch```
 
 ## Troubleshooting Movella
 
