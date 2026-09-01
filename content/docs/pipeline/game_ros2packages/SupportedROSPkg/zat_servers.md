@@ -1,6 +1,6 @@
-## 3.2. ROS2 packages
+# 3.2. ROS2 packages
 
-### 3.2.5. [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
+# [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
 
 **zat_servers** is a ROS 2 package includes the servers and proxies used in this pipeline. 
 This package includes:
@@ -11,14 +11,14 @@ This package includes:
 3. **zat_proxy** 
   - A proxy between the flask server and ROS2
 
-##### 3.2.5.1 Dependencies
+## Dependencies
 - ROS2 Humble
 - zat_ros2_msgs
 
 To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
 
 
-#### 3.2.5.2 Installation
+## Installation
 
 The installation steps are mentioned below. Use **BASH** shell to execute this commands.If the *src* folder does not exist, create one with the step bellow and navigate to it.
 ```
@@ -86,7 +86,7 @@ To install cpr (C++ Requests: Curl for People):
 
 ```
 
-#### 3.2.5.3 Build and source the workspace
+## Build and source the workspace
 
 Follow the beloow mentioned steps to build and source the workspace after installing all dependenciies.
 
@@ -98,8 +98,8 @@ colcon build --packages-select zat_servers
 source install/setup.bash
 ```
 
-#### 3.2.5.4 Usage
-##### 1. To run zat_proxy
+## 3.2.5.4 Usage
+### 1. To run zat_proxy
 
 As a ROS node:
 ```console
@@ -111,13 +111,13 @@ With ROS launch:
 ros2 launch zat_proxy ros_http_proxy.py
 ```
 
-##### 2. To run zat_http_server
+### 2. To run zat_http_server
 
 ```console
 cd zat_was/src/zat_http_server/src
 python -m zat_http_server.app
 ```
-##### 3. To run zat_bridge
+### 3. To run zat_bridge
 
 To enable and start the MQTT server
 
