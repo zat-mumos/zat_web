@@ -1,3 +1,9 @@
+---
+title: "Introduction"
+weight: 1
+bookCollapseSection: true
+---
+
 # Introduction
 The Rhine-Ruhr Center for Assistive Technologies (ZAT Rhine-Ruhr) project aims to build and open-source infrastructure for assistive technologies, following data protection compliances.
 ZAT focus on proactive adaptive solitions including assistive devices that support adaptability in work, housing, health, mobility, and education. The project is a collaboration between Rhine-Waal University of Applied Sciences, Niederrhein University of Applied Sciences, Bonn-Rhein-Sieg University of Applied Sciences, and the University of Duisburg- Essen.
