@@ -1,3 +1,10 @@
+---
+title: "movella_pkg"
+weight: 2
+bookCollapseSection: true
+---
+
+
 # ROS2 Package: movella_xSens_dot
 
 This ROS2 package provides an integration mechanism for working with Movella Xsens Dot Sensors and the Proxy server
@@ -40,6 +47,8 @@ The custom ROS messages required by the *movella_xSens_dot* are contained in the
 ### 2. Clone repository
 - Go inside the zat_ws/src
 
+`cd zat_ws/src`
+
 - Clone the repo:
 
 `git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor.git`
@@ -48,13 +57,22 @@ The custom ROS messages required by the *movella_xSens_dot* are contained in the
 ### 3.Install dependencies:
 
 - Navigate to the movella_xsens_dot package directory
+`cd movella_xsens_dot`
 
-- Make the movella_dependencies.sh executable (chmod +x ./movella_dependencies.sh)
+- Make the movella_dependencies.sh executable
+`chmod +x ./movella_dependencies.sh`
 
-- Navigate to the movella_pkg directory and copy the Movella SDK package here
+- Navigate to the movella_pkg directory
+`cd movella_pkg`
+
+- Copy the Movella SDK package here
 
 - Return to movella_xsens_dot package directory and run the bash script 
-`./movella_dependencies.sh`
+
+```
+cd ..
+./movella_dependencies.sh
+```
 
 
 ### 4. Build the ROS2 package:
