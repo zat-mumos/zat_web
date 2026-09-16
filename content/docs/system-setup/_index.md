@@ -20,10 +20,10 @@ This section covers instructions to setup the pipeline for this project on a new
 ## Prerequisites
 - Git installation + Git identity configuration:
 
-´´´
+```
 git config --global user.name "Your Full Name"
 git config --global user.email "your_email@example.com"
-´´´
+```
 
 To verify the configuration use:
 ```
@@ -69,69 +69,189 @@ git clone 'https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launch
 ```
 
 ## Installation
-Follow the zat-launcher README to install the dependencies and build the project.
-```
-cd consor/Sensors
-chmod +x sensor_dependencies.sh
+
+Follow the instructions to setup the system to run the complete pipeline.
+
+### Setup ROS2 packages
+
+| Repository | Role |
+|---|---|
+| zat_perception | Face features, pose, emotion, and engagement estimation |
+| zat_servers | HTTP server, ROS1↔ROS2 bridge, and proxy node |
+| zat_user_interface | Control panel and language-learning game front ends |
+| zat_games | Quiz logic and scoring for the language-learning game |
+| zat_rag | Retrieval-augmented feedback on learner answers |
+| consor | Middleware connecting wearable sensor drivers to ROS topics |
+| zat_ros2_msgs | Custom ROS message definitions shared across the pipeline |
+
+{{< hint info >}}
+`zat_saver` (rosbag recording) is also cloned as a dependency — see the Saver Panel documentation for its web control panel.
+{{< /hint >}}
+
+```bash
+# The script clones all seven sibling repositories alongside it and installs the Python requirements.
+./dependencies.sh. 
 ```
 
-### For running all the sensor dependencies installation:
+The below-mentioned commands are run by `dependencies.sh`. To manually clone the repositories, run them using the below commands:
+```bash
+cd ..
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_ros2_msgs.git
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_perception.git
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_servers.git
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_user_interface.git
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_games.git
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/consor
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_rag
+git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_saver
+cd zat_launcher
+pip install -r requirements.txt
+```
+
+**Build the workspace**
+```bash
+source /opt/ros/humble/setup.bash
+colcon build
+```
+
+{{< hint warning >}}
+⚠️ Make sure `ros-humble-vision-msgs` is installed before building, or `colcon build` will fail:
+```bash
+sudo apt install ros-humble-vision-msgs
+```
+{{< /hint >}}
+
+At this stage, all dependent repositories are downloaded and setup. However, other dependencies specific to each ROS2 package is not installed. Follow instructions in next section to install other dependencies.
+
+### Install ROS2 package specific dependencies
+
+The entire pipeline can be run in 3 ways: 
+1. camera scenario pipeline
+2. wearable scenario pipeline
+3. full pipeline (both camera & wearable)
+
+
+To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
+- consor
+- zat_servers
+- zat_ros2_msgs
+- zat_user_interface
+
+To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
+- zat_perception
+- zat_servers
+- zat_rag
+- zat_user_interface
+- zat_games
+- zat_ros2_msgs
+
+To run both pipeline, all dependencies should be installed.
+
+
+#### consor
+
+Consor is a repository which comprises of all sensor related ROS2 packages. To know more about the sensors, refer to << link to Sensors >>. Supported sensors are eSense, Movella and EmotiBit sensors.
+
+To install sensor dependencies follow the steps below:
+
+```
+cd $HOME
+cd zat_ws/src/consor/Sensors
+```
+
+##### For running all the sensor dependencies installation:
 ```
 ./sensor_dependencies.sh
 ```
 
-### For running ONLY the Movella xSesns DOT sensors:
+##### For running ONLY the Movella xSesns DOT sensors:
 ```
 ./sensor_dependencies.sh movella
 ```
 
-### For running ONLY the eSense sensors:
+##### For running ONLY the eSense sensors:
 ```
 ./sensor_dependencies.sh esense
 ```
 
-### For running ONLY the EmotiBit sensors:
+##### For running ONLY the EmotiBit sensors:
 ```
 ./sensor_dependencies.sh emotibit
 ```
 
-### For running ONLY the OpenBCI sensors:
+##### For running ONLY the OpenBCI sensors:
 ```
 ./sensor_dependencies.sh openbci
 ```
 
-## Build the Project
-
-### Source the ROS2 Humble if not added in the bashrc:
-
-`source /opt/ros/humble/setup.bash`
-- Build the project using `colcon build` (_outside the workspace!_)
-
-- **If the build fails due to missing ‘vision_msgs’**
-
-Try: `sudo apt install ros-humble-vision-msgs`
-
-- Source the setup.bash : `source install/setup.bash`
-
-**Follow the readme of the respective sub-repositories for launching it**
-
-<!-- ## Sensor Dependencies
-
-These are the steps for installing all the sensor dependencies:
+#### zat_perception
 
 ```
-cd src/consor/Sensors
-chmod +x sensor_dependencies.sh
-./sensor_dependencies.sh
-``` -->
+# To register the server’s public key
+sudo mkdir -p /etc/apt/keyrings
+curl -sSf https://librealsense.intel.com/Debian/librealsense.pgp | sudo tee /etc/apt/keyrings/librealsense.pgp > /dev/null
 
-<!-- (_Do not give sudo access to the shell scripts!_) -->
+# to install HTTPS support
+sudo apt-get install apt-transport-https
 
+# to install REalSense drivers and libraries
+sudo apt update
+sudo apt install librealsense2-dkms
+sudo apt install librealsense2=2.55.1-0~realsense.12474
 
-<!-- ## Python Virtual Environment
+# to install ROS wrapper for RealSense
+sudo apt install ros-humble-realsense2-camera
+```
 
-- Create a new virtual environment (for e.g. `zat_venv`): `python3 -m venv zat_venv`
-- Activating the environment: `source zat_venv/bin/activate`
-- The new virtual enviroment would not have pip: `pip install --upgrade pip` -->
+```
+# install dependencies for zat_perception
+cd $HOME
+cd zat_ws/src/zat_perception
+pip install -r requirements.txt
+```
+
+#### zat_rag
+
+```
+cd $HOME
+cd zat_ws/src/zat_rag
+pip install -r requirements.txt
+```
+
+#### zat_servers
+
+##### zat_proxy
+
+```
+cd $HOME
+sudo apt-get install nlohmann-json3-dev
+git clone https://github.com/libcpr/cpr.git
+cd cpr && mkdir build && cd build
+cmake .. -DCPR_USE_SYSTEM_CURL=ON
+cmake --build . --parallel
+sudo cmake --install .
+```
+
+##### zat_http_server
+
+```
+python -m build
+cd dist
+pip install zat_http_server-0.0.1-py3-none-any.whl
+zat_http_server
+```
+
+##### zat_bridge
+
+```
+sudo apt install mosquitto mosquitto-clients
+pip install paho-mqtt
+```
+
+#### zat_user_interface
+
+```
+sudo apt install npm
+```
 
 To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>**. There are detailed instructions on installing the sensor-specific dependencies in **<< link to Section IV: ZAT Pipeline >>**.
