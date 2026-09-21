@@ -1,13 +1,13 @@
 ---
 title: "movella_pkg"
 weight: 2
-bookCollapseSection: true
+bookCollapseSection: false
 ---
 
 
 # ROS2 Package: movella_xSens_dot
 
-This ROS2 package provides an integration mechanism for working with Movella Xsens Dot Sensors and the Proxy server
+This ROS2 package provides an integration mechanism for working with Movella Xsens Dot Sensors and the Proxy server.
  
 The Movella sensors provide data from the following streams:
 - linear acceleration
@@ -20,21 +20,6 @@ Each sensor sends 16 numbers:
 - Acceleration (x,y,z)
 - Gyroscope (x,y,z)
 - Magnetometer(x,y,z)
-
-## System Requirements
-- CPU 64-bit (x86_64) architecture (amd64)
-- Internet connectivity (wired or wireless)
-- Bluetooth 5.0 or higher (BLE required)
-
-## Hardware Setup
-Our setup consist on connecting the Movella Dot sensors throguh bluetooth to the CPU as follows:
-1. Long press each Movella Dot sensor to turn it on. The LED will turn on green for 2 seconds.
-2. Turn on the NUC. If the sensors were previously connected to the NUC, they will automatically try to connect.
-3. Once the sensors are connected to the NUC and ready to use, they will blink green once every 10 seconds.
-
-> [!TIP]
-> If you see a different LED behavior during this process, consult the [Xsens DOT  user manual](https://www.xsens.com/support/software-documentation).
-
 
 ## Prerequisites
 - Ubuntu 22.04 LTS + ROS2 Humble
@@ -50,38 +35,91 @@ git config --global user.email "your_email@example.com"
 
 ## Dependencies
 The custom ROS messages required by the *movella_xSens_dot* are contained in the [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) repository. This is included in the releases.
+
+## Movella First Connection
+
+> [!TIP]
+> Skip to the next section if you have already connected Movella DOT to your system.
+
+### 1. Download Movella SDK
+- From [Xsens Software](https://www.xsens.com/support/software-documentation) under the Xsens DOT section, in the "Latest stable software - PC" subsection, and clic on the Linux version
+- Extract the Movella SDK package
+- Run “sudo ./<PC SDK Install Script Name>.sh”
+- Install extra dependencies using: “sudo apt-get install build-essential curl cmake libgfortran4 libxcb-xkb-dev libcurl4-openssl-dev libbluetooth-dev”
+- Copy your Movella SDK so that the directory structure looks as follows:
+
+```
+zat_ws/src/consor/Sensors/movella_xSense_dot/movella_pkg/
+├── launch/              
+├── movella_pkg/
+│   ├── __init__.py
+|   ├── imu_batch_node.py
+|   ├── my_node.py
+|   ├── publisher_node_test.py
+│   └── (YOU ADD MOVELLA SDK FILES HERE!)
+├── resource/              
+├── movella_dependencies.sh  
+├── package.xml
+├── setup.cfg
+├── setup.py
+```
+- For more information refer to [Movella DOT PC SDK Guide](https://base.xsens.com/s/article/Movella-DOT-PC-SDK-Guide?language=en_US)
+
+### 2. Connect Movella DOT to your PC via Bluetooth
+- Turn on de device by pressing and holding the power button on the Movella DOT for about 5 seconds until the light turns green for 2 seconds
+- After turning the device on, it will start blinking yellow 1 time per second showing it is ready to connect
+- Make sure the Bluetooth on your PC is turned on
+- Run the provided SDK sample scripts to handle the BLE scanning, pairing, and handshake data streams
+
+## Hardware Setup
+Our setup consist on connecting the Movella Dot sensors throguh bluetooth to the PC as follows:
+1. Long press each Movella Dot sensor to turn it on. The LED will turn on green for 2 seconds
+2. Turn on the PC and ensure the Bluetooth is turned on
+3. Follow the 'Installation and Usage' section to connect your Movella DOT to your PC. Once the sensors are connected and ready to use, they will blink green once every 10 seconds
+
+> [!TIP]
+> If you see a different LED behavior during this process, consult the [Xsens DOT  user manual](https://www.xsens.com/support/software-documentation).
+
  
 ## Installation and Usage
-### 1. Download Movella SDK
-- From [Xsens Software](https://www.xsens.com/support/software-documentation?hsCtaTracking=39d661fa-2ea8-4478-955e-01d0d8885f14%7C3ad1c7d6-9c3a-42e9-b424-5b15b9d0924e) under the Xsens DOT section, in the "Latest stable software - PC" subsection, and clic on the Linux version.
-- Unzip the Movella SDK package
-### 2. Clone repository
-- Go inside the zat_ws/src
 
-```cd zat_ws/src```
+### 1. Clone repository
+- Go inside the `zat_ws/src`
+
+```
+cd zat_ws/src
+```
 
 - Clone the repo:
 
-```git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor.git```
+```
+git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor.git
+```
 
 
-### 3.Install dependencies:
+### 2.Install dependencies:
 
-- Navigate to the movella_xsens_dot package directory
+- Navigate to `movella_pkg` package directory
 
-```cd movella_xsens_dot```
+```
+cd consor/Sensors/movella_xsens_dot/movella_pkg
+```
 
-- Make the movella_dependencies.sh executable
+- Make the `movella_dependencies.sh` executable
 
-```chmod +x ./movella_dependencies.sh```
+```
+chmod +x ./movella_dependencies.sh
+```
 
-- Navigate to the movella_pkg directory
+- Navigate to the `movella_pkg` directory
 
-```cd movella_pkg```
+```
+cd movella_pkg
+```
 
-- Copy the Movella SDK package here
+- Ensure that the Movella SDK package is here
 
-- Return to movella_xsens_dot package directory and run the bash script 
+- Return to `movella_xsens_dot` package directory and run the bash script 
 
 ```
 cd ..
@@ -89,15 +127,20 @@ cd ..
 ```
 
 
-### 4. Build the ROS2 package:
+### 3. Build the ROS2 package:
 
-- Go outside the ~/zat_ws and build the movella package
+- Navigate to the `~/zat_ws` and build the movella package
 
-```colcon build --packages-select movella_pkg```
+```
+cd ~/zat_ws
+colcon build --packages-select movella_pkg
+```
 
-### 5. Run the launch file with parameters:
+### 4. Run the launch file with parameters:
 
-```ros2 launch movella_pkg movella_launch```
+```
+ros2 launch movella_pkg movella_launch
+```
 
 ## Troubleshooting Movella
 
@@ -106,4 +149,4 @@ cd ..
 - Check if they're already connected to something else
 
 **"Can't import xdpchandler"**
-- You forgot to add `xdpchandler.py` to the movella_Pkg folder
+- You forgot to add `Movella SDK` to the `movella_pkg/movella_pkg` folder
