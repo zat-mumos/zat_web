@@ -45,7 +45,7 @@ Move the downloaded contents from the releases page to the *src* folder.
 The workspace should be built before the code can be executed. This can be done by:
 ```
 # Navigate to the home directory
-cd
+cd $HOME
 
 # go to zat workspace
 cd zat_ws
@@ -54,11 +54,49 @@ cd zat_ws
 source /opt/ros/humble/setup.bash
 
 # build the workspace
-colcon build --packages-select zat_irl
+colcon build --packages-select emotibit_sdk esense_pkg openbci_pkg movella_pkg
 
 # source the workspace
 source install/setup.bash
 ```
+
+### Run the packages in consor repository
+
+In separate terminals run the following commands:
+
+```
+# Launch ROS2 package for esense sensors
+ros2 launch esense_pkg launch.py
+```
+
+```
+# Launch ROS2 package for emotibit sensors
+ros2 launch emotibit_sdk launch.py
+```
+
+```
+# Launch ROS2 package for movella sensors
+ros2 launch movella_pkg launch.py
+```
+
+```
+# Launch ROS2 package for openbci sensors
+ros2 launch openbci_pkg launch.py
+```
+
+This will launch all the ROS2 nodes for acquiring and publishing sensor data. Assuming that the sensors are all connected to the system, the sensor data will be published to the specific ROS2 topics. This can be checked by running the commands:
+
+```
+# List available ROS2 topics
+ros2 topic list
+```
+
+```
+# Echo data published to ROS message
+ros2 topic echo  <ROS2 topic name>
+```
+
+To visualise the data published, UI will have to be run. This is part of the wearable scenario pipeline which is described in detail in the [launcher](../launcher/zat_launchers.md) section.
 
 #### Troubleshooting
 <details>
