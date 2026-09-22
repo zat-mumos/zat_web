@@ -42,7 +42,7 @@ The custom ROS messages required by the *movella_xSens_dot* are contained in the
 > Skip to the next section if you have already connected Movella DOT to your system.
 
 ### 1. Download Movella SDK
-- From [Xsens Software](https://www.xsens.com/support/software-documentation) under the Xsens DOT section, in the "Latest stable software - PC" subsection, and clic on the Linux version
+- From [Xsens Software](https://www.xsens.com/support/software-documentation) under the Xsens DOT section, in the "Latest stable software - PC" subsection, and click on the Linux version
 - Extract the Movella SDK package
 - Run “sudo ./<PC SDK Install Script Name>.sh”
 - Install extra dependencies using: “sudo apt-get install build-essential curl cmake libgfortran4 libxcb-xkb-dev libcurl4-openssl-dev libbluetooth-dev”
@@ -53,10 +53,10 @@ zat_ws/src/consor/Sensors/movella_xSense_dot/movella_pkg/
 ├── launch/              
 ├── movella_pkg/
 │   ├── __init__.py
-|   ├── imu_batch_node.py
-|   ├── my_node.py
-|   ├── publisher_node_test.py
-│   └── (YOU ADD MOVELLA SDK FILES HERE!)
+│   ├── imu_batch_node.py
+│   ├── my_node.py
+│   ├── publisher_node_test.py
+│   └── (ADD MOVELLA SDK FILES HERE!)
 ├── resource/              
 ├── movella_dependencies.sh  
 ├── package.xml
@@ -65,17 +65,17 @@ zat_ws/src/consor/Sensors/movella_xSense_dot/movella_pkg/
 ```
 - For more information refer to [Movella DOT PC SDK Guide](https://base.xsens.com/s/article/Movella-DOT-PC-SDK-Guide?language=en_US)
 
-### 2. Connect Movella DOT to your PC via Bluetooth
-- Turn on de device by pressing and holding the power button on the Movella DOT for about 5 seconds until the light turns green for 2 seconds
-- After turning the device on, it will start blinking yellow 1 time per second showing it is ready to connect
+### 2. Connect Movella DOT to Your PC via Bluetooth
+- Turn on the device by pressing and holding the power button on the Movella DOT for about five seconds until the light turns green for two seconds
+- After turning the device on, it will start blinking yellow one time per second showing it is ready to connect
 - Make sure the Bluetooth on your PC is turned on
 - Run the provided SDK sample scripts to handle the BLE scanning, pairing, and handshake data streams
 
 ## Hardware Setup
-Our setup consist on connecting the Movella Dot sensors throguh bluetooth to the PC as follows:
-1. Long press each Movella Dot sensor to turn it on. The LED will turn on green for 2 seconds
+Our setup consist on connecting the Movella Dot sensors throguh Bluetooth to the PC as follows:
+1. Long press each Movella Dot sensor to turn it on. The LED will turn on green for two seconds
 2. Turn on the PC and ensure the Bluetooth is turned on
-3. Follow the 'Installation and Usage' section to connect your Movella DOT to your PC. Once the sensors are connected and ready to use, they will blink green once every 10 seconds
+3. Follow the 'Installation and Usage' section to connect your Movella DOT to your PC. When the sensors are connected and ready for use, they will blink green once every 10 seconds
 
 > [!TIP]
 > If you see a different LED behavior during this process, consult the [Xsens DOT  user manual](https://www.xsens.com/support/software-documentation).
@@ -127,7 +127,7 @@ cd ..
 ```
 
 
-### 3. Build the ROS2 package:
+### 3. Build the ROS 2 package:
 
 - Navigate to the `~/zat_ws` and build the movella package
 
@@ -146,7 +146,7 @@ ros2 launch movella_pkg movella_launch
 
 **"No devices found"**
 - Make sure sensors are on and in Bluetooth range
-- Check if they're already connected to something else
+- Check if they are already connected to something else
 
 **"Can't import xdpchandler"**
 - You forgot to add `Movella SDK` to the `movella_pkg/movella_pkg` folder
