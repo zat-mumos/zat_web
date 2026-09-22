@@ -4,12 +4,12 @@ weight: 1
 bookCollapseSection: true
 ---
 
-# System Setup
+<!-- # System Setup -->
 
 This section covers instructions to setup the pipeline for this project on a new system.
 
 
-## System requirements
+# System requirements
 
 - CPU 64-bit (x86_64) architecture (amd64)
 - Ubuntu 22.04 LTS cleanly installed with full desktop version
@@ -17,7 +17,7 @@ This section covers instructions to setup the pipeline for this project on a new
 - Bluetooth 5.0 or higher (BLE required)
 - Administrator or **sudo** access to the system
 
-## Prerequisites
+# Prerequisites
 - Git installation + Git identity configuration:
 
 ```
@@ -48,7 +48,7 @@ echo $ROS_DISTRO
 > The instructions to install ROS2 Humble is on the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
 
 
-## SSH setup
+# SSH setup
 1. Generate SSH key for git
 2. Print the public key and copy it on the git ssh settings
 3. Verify in using:
@@ -56,7 +56,7 @@ echo $ROS_DISTRO
 ssh -T git@git.inf.h-brs.de
 ```
 
-## Clone Repository (ZAT-Launcher)
+# Clone Repository (ZAT-Launcher)
 - Create a workspace folder (e.g. `zat_ws`)
 
 ```
@@ -68,11 +68,11 @@ mkdir -p zat_ws/src && cd zat_ws/src
 git clone 'https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launcher.git'
 ```
 
-## Installation
+# Installation
 
 Follow the instructions to setup the system to run the complete pipeline.
 
-### Setup ROS2 packages
+## Setup ROS2 packages
 
 | Repository | Role |
 |---|---|
@@ -93,6 +93,11 @@ Follow the instructions to setup the system to run the complete pipeline.
 ./dependencies.sh. 
 ```
 
+<details>
+
+<summary> To manually clone the repositories instead, run the commands: </summary>
+
+
 The below-mentioned commands are run by `dependencies.sh`. To manually clone the repositories, run them using the below commands:
 ```bash
 cd ..
@@ -107,6 +112,8 @@ git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_saver
 cd zat_launcher
 pip install -r requirements.txt
 ```
+
+</details>
 
 **Build the workspace**
 ```bash
@@ -123,107 +130,124 @@ sudo apt install ros-humble-vision-msgs
 
 At this stage, all dependent repositories are downloaded and setup. However, other dependencies specific to each ROS2 package is not installed. Follow instructions in next section to install other dependencies.
 
-### Install ROS2 package specific dependencies
+## Install ROS2 package specific dependencies
 
 The entire pipeline can be run in 3 ways: 
 1. camera scenario pipeline
 2. wearable scenario pipeline
 3. full pipeline (both camera & wearable)
 
+<br>
 
-To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
-- consor
-- zat_servers
-- zat_ros2_msgs
-- zat_user_interface
+1. To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
 
-To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
-- zat_perception
-- zat_servers
-- zat_rag
-- zat_user_interface
-- zat_games
-- zat_ros2_msgs
+    <details>
+    <summary> Suppored packages for wearable scenario pipeline </summary>
 
-To run both pipeline, all dependencies should be installed.
+    ### consor
+
+    Consor is a repository which comprises of all sensor related ROS2 packages. To know more about the sensors, refer to << link to Sensors >>. Supported sensors are eSense, Movella and EmotiBit sensors.
+
+    To install sensor dependencies follow the steps below:
+
+    ```
+    cd $HOME
+    cd zat_ws/src/consor/Sensors
+    ```
+
+    > [!NOTE]
+    > For Movella sensors you need to download the [Movella SDK](https://www.xsens.com/support/software-documentation). If you are not familiarized with Movella, check the [Movella Documentation](../pipeline) before running the `all sensor dependencies` or `Movella dependencies`.
 
 
-#### consor
+    #### For running all the sensor dependencies installation:
+    ```
+    ./sensor_dependencies.sh
+    ```
 
-Consor is a repository which comprises of all sensor related ROS2 packages. To know more about the sensors, refer to << link to Sensors >>. Supported sensors are eSense, Movella and EmotiBit sensors.
+    <details>
 
-To install sensor dependencies follow the steps below:
+    <summary> Install dependencies only for a few supported sensors </summary>
 
-```
-cd $HOME
-cd zat_ws/src/consor/Sensors
-```
+    #### For running ONLY the Movella xSesns DOT sensors:
+    ```
+    ./sensor_dependencies.sh movella
+    ```
 
-> [!NOTE]
-> For Movella sensors you need to download the [Movella SDK](https://www.xsens.com/support/software-documentation). If you are not familiarized with Movella, check the [Movella Documentation]() before running the `all sensor dependencies` or `Movella dependencies`.
+    #### For running ONLY the eSense sensors:
+    ```
+    ./sensor_dependencies.sh esense
+    ```
 
-##### For running all the sensor dependencies installation:
-```
-./sensor_dependencies.sh
-```
+    #### For running ONLY the EmotiBit sensors:
+    ```
+    ./sensor_dependencies.sh emotibit
+    ```
 
-##### For running ONLY the Movella xSesns DOT sensors:
-```
-./sensor_dependencies.sh movella
-```
+    #### For running ONLY the OpenBCI sensors:
+    ```
+    ./sensor_dependencies.sh openbci
+    ```
 
-##### For running ONLY the eSense sensors:
-```
-./sensor_dependencies.sh esense
-```
+    </details>
+    </details>
 
-##### For running ONLY the EmotiBit sensors:
-```
-./sensor_dependencies.sh emotibit
-```
+<br>
 
-##### For running ONLY the OpenBCI sensors:
-```
-./sensor_dependencies.sh openbci
-```
+2. To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
 
-#### zat_perception
+    <details>
 
-```
-# To register the server’s public key
-sudo mkdir -p /etc/apt/keyrings
-curl -sSf https://librealsense.intel.com/Debian/librealsense.pgp | sudo tee /etc/apt/keyrings/librealsense.pgp > /dev/null
+    <summary> Supported packages for camera scenario pipeline </summary>
 
-# to install HTTPS support
-sudo apt-get install apt-transport-https
+    ### zat_perception
 
-# to install REalSense drivers and libraries
-sudo apt update
-sudo apt install librealsense2-dkms
-sudo apt install librealsense2=2.55.1-0~realsense.12474
+    ```
+    # To register the server’s public key
+    sudo mkdir -p /etc/apt/keyrings
+    curl -sSf https://librealsense.intel.com/Debian/librealsense.pgp | sudo tee /etc/apt/keyrings/librealsense.pgp > /dev/null
 
-# to install ROS wrapper for RealSense
-sudo apt install ros-humble-realsense2-camera
-```
+    # to install HTTPS support
+    sudo apt-get install apt-transport-https
 
-```
-# install dependencies for zat_perception
-cd $HOME
-cd zat_ws/src/zat_perception
-pip install -r requirements.txt
-```
+    # to install REalSense drivers and libraries
+    sudo apt update
+    sudo apt install librealsense2-dkms
+    sudo apt install librealsense2=2.55.1-0~realsense.12474
 
-#### zat_rag
+    # to install ROS wrapper for RealSense
+    sudo apt install ros-humble-realsense2-camera
+    ```
 
-```
-cd $HOME
-cd zat_ws/src/zat_rag
-pip install -r requirements.txt
-```
+    ```
+    # install dependencies for zat_perception
+    cd $HOME
+    cd zat_ws/src/zat_perception
+    pip install -r requirements.txt
+    ```
 
-#### zat_servers
+    ### zat_rag
 
-##### zat_proxy
+    ```
+    cd $HOME
+    cd zat_ws/src/zat_rag
+    pip install -r requirements.txt
+    ```
+    </details>
+
+<br>
+
+3. To run both pipeline, camera and wearable scenario dependencies should be installed. 
+
+<br>
+
+Further, the following packages are common for both scenarios. Their dependecies can be installed using the below-mentioned steps:
+<details>
+
+<summary> Common packages for both scenarios </summary>
+
+### zat_servers
+
+#### zat_proxy
 
 ```
 cd $HOME
@@ -235,7 +259,7 @@ cmake --build . --parallel
 sudo cmake --install .
 ```
 
-##### zat_http_server
+#### zat_http_server
 
 ```
 python -m build
@@ -244,17 +268,21 @@ pip install zat_http_server-0.0.1-py3-none-any.whl
 zat_http_server
 ```
 
-##### zat_bridge
+#### zat_bridge
 
 ```
 sudo apt install mosquitto mosquitto-clients
 pip install paho-mqtt
 ```
 
-#### zat_user_interface
+### zat_user_interface
 
 ```
 sudo apt install npm
 ```
 
-To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>**. There are detailed instructions on installing the sensor-specific dependencies in **<< link to Section IV: ZAT Pipeline >>**.
+</details>
+
+<br>
+
+To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>** and refer to **<< link to Section IV: Pipeline >>** for instructions on running the pipeline.
