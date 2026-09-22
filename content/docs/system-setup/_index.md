@@ -232,6 +232,17 @@ The entire pipeline can be run in 3 ways:
     cd zat_ws/src/zat_rag
     pip install -r requirements.txt
     ```
+
+    #### zat_servers (zat_bridge)
+
+
+    #### zat_bridge
+
+    ```
+    sudo apt install mosquitto mosquitto-clients
+    pip install paho-mqtt
+    ```
+
     </details>
 
 <br>
@@ -266,13 +277,6 @@ python -m build
 cd dist
 pip install zat_http_server-0.0.1-py3-none-any.whl
 zat_http_server
-```
-
-#### zat_bridge
-
-```
-sudo apt install mosquitto mosquitto-clients
-pip install paho-mqtt
 ```
 
 ### zat_user_interface
