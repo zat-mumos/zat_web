@@ -159,6 +159,9 @@ cd $HOME
 cd zat_ws/src/consor/Sensors
 ```
 
+> [!NOTE]
+> For Movella sensors you need to download the [Movella SDK](https://www.xsens.com/support/software-documentation). If you are not familiarized with Movella, check the [Movella Documentation]() before running the `all sensor dependencies` or `Movella dependencies`.
+
 ##### For running all the sensor dependencies installation:
 ```
 ./sensor_dependencies.sh
