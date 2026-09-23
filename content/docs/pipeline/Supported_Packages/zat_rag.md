@@ -1,6 +1,10 @@
-# ROS2 packages
+---
+title: "ZAT Rag"
+weight: 2
+bookCollapseSection: false
+---
 
-# [zat_rag](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_rag.git)
+# ROS2 package: [zat_rag](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_rag.git)
 
 This package includes Retrieval-Augmented Generation for language learning scenario. This package is used to give feedback to the students based on their answers
 

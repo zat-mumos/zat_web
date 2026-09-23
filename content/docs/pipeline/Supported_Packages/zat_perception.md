@@ -1,6 +1,10 @@
-# ROS2 packages
+---
+title: "ZAT Perception"
+weight: 2
+bookCollapseSection: false
+---
 
-# [zat_perception](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_perception.git)
+# ROS2 package: [zat_perception](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_perception.git)
 
 This package includes all the ROS2 nodes related to perception. It has three main nodes which are used in this pipeline
 1. **zat_face_feature_detector**

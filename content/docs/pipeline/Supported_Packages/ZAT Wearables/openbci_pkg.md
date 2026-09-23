@@ -1,5 +1,5 @@
 ---
-title: "openbci_pkg"
+title: "OpenBCI"
 weight: 1
 bookCollapseSection: false
 ---

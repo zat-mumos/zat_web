@@ -1,6 +1,10 @@
-## 3.2. ROS2 packages
+---
+title: "ZAT User Interface"
+weight: 2
+bookCollapseSection: false
+---
 
-### 3.2.2. [zat_user_interface](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_user_interface.git)
+# ROS2 package: [zat_user_interface](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_user_interface.git)
 This package maintains the front end part of the game pipeline. It includes to pages **control panel** webpage **Game Interface** webpage. 
 
 #### 3.2.2.1 Dependencies

@@ -1,17 +1,16 @@
 ---
 title: "Consor"
 weight: 2
-bookCollapseSection: true
+bookCollapseSection: false
 ---
-
-# Consor
+# CONSOR
 
 Consor stands for 'Connectivity for Sensor Network'. The overall idea of this repository is to act as generalized middleware component mainly designed to connect different sensor drivers with a ROS Node on different modes of communication (such as Bluetooth, WiFi, etc.)
 <br>
 All supported sensors have a publisher that publishes the sensor data to specific ROS Topics. The steps to install dependencies and set up sensors that are supported by SensorKoffer is mentioned in this section.
 
-## Setting up consor
-### Requirements & Dependencies
+# Setting up consor
+## Requirements & Dependencies
 
 The Sensorkoffer is tested with [ROS2 Humble](https://docs.ros.org/en/humble/index.html). It can be installed using instructions from the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
 Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) which contains custom ROS messages that are utlilised by consor. 
@@ -20,7 +19,7 @@ Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://
 2. [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs)
 
 
-### Setting up ROS workspace & downloading repositories
+## Setting up ROS workspace & downloading repositories
 
 Here are the instructions to set up the ROS workspace for the pipeline and download repositories that are required to run *ONLY* consor. 
 <br><br>
@@ -40,7 +39,7 @@ Then, create a ROS2 workspace. A ROS workspace is a folder or directory with all
 
 Move the downloaded contents from the releases page to the *src* folder. 
 
-### Building the workspace
+## Building the workspace
 
 The workspace should be built before the code can be executed. This can be done by:
 ```
@@ -60,7 +59,7 @@ colcon build --packages-select emotibit_sdk esense_pkg openbci_pkg movella_pkg
 source install/setup.bash
 ```
 
-### Run the packages in consor repository
+## Run the packages in consor repository
 
 In separate terminals run the following commands:
 
@@ -98,7 +97,20 @@ ros2 topic echo  <ROS2 topic name>
 
 To visualise the data published, UI will have to be run. This is part of the wearable scenario pipeline which is described in detail in the [launcher](../launcher/zat_launchers.md) section.
 
-#### Troubleshooting
+# Supported Sensors & ROS2 packages
+
+Each sensor supported by the Sensorkoffer has a ROS2 package. The data acquired from the sensors are published to ROS2 topics. The ROS2 packages for the supported sensors are mentioned below:
+
+| Sensor Name | ROS2 Package Name |
+| :---: | :---: |
+| EmotiBit | [emotibit_sdk](/docs/pipeline/consor/SupportedSensorsRosPkg/emotibit_sdk/#ros2-package-emotibit_sdk) |
+| eSense | [esense_pkg](/docs/pipeline/consor/SupportedSensorsRosPkg/esense_pkg/#ros2-package-esense_pkg)|
+| OpenBCI | [openbci_pkg](/docs/pipeline/consor/SupportedSensorsRosPkg/openbci_pkg/#ros2-package-openbci_pkg) |
+
+Refer to the respective sections for instructions on installation and usage.
+
+
+# Troubleshooting
 <details>
 <summary>If the build fails due to missing ‘vision_msgs’: </summary>
 

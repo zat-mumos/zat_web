@@ -1,5 +1,5 @@
 ---
-title: "esense_pkg"
+title: "eSense"
 weight: 1
 bookCollapseSection: false
 ---

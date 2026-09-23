@@ -1,5 +1,5 @@
 ---
-title: "emotibit_sdk"
+title: "EmotiBit"
 weight: 1
 bookCollapseSection: false
 ---

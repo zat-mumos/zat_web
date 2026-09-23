@@ -1,5 +1,5 @@
 ---
-title: "movella_pkg"
+title: "Movella xSens Dot"
 weight: 2
 bookCollapseSection: false
 ---

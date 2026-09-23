@@ -1,6 +1,9 @@
-# ROS2 packages
-
-# [zat_games](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_games.git)
+---
+title: "ZAT Games"
+weight: 2
+bookCollapseSection: false
+---
+# ROS2 package: [zat_games](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_games.git)
 
 **zat_games** is a ROS2 packages which includes the implementation of game logics in the pipeline.It is responsible for managing quiz questions and maintaining the scoring system throughout the gameplay.
 

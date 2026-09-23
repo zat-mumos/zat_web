@@ -1,6 +1,10 @@
-# 3.2. ROS2 packages
+---
+title: "ZAT Servers"
+weight: 2
+bookCollapseSection: false
+---
 
-# [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
+# ROS2 package: [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
 
 **zat_servers** is a ROS 2 package includes the servers and proxies used in this pipeline. 
 This package includes:

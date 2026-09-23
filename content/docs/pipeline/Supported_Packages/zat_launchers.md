@@ -1,9 +1,10 @@
 ---
-title: "zat_launcher"
-weight: 6
+title: "ZAT Launcher"
+weight: 2
+bookCollapseSection: false
 ---
 
-# zat_launcher
+# ROS2 package: [zat_launcher](https://git.inf.h-brs.de/zat-rhein-ruhr/mumos/zat_launcher.git) 
 
 `zat_launcher` is the **master switchboard** of the ZAT sensor box. It is a ROS 2 Humble package with no logic of its own - instead it **includes the right combination of nodes** for whichever scenario you're running, camera-based or wearable-based, and exposes a single command to bring the whole pipeline up.
 
