@@ -29,7 +29,7 @@ To verify the configuration use:
 ```
 git config --global -list
 ```
-- Python 3.7 or higher + pip installation. Check the version with the following command:
+- Python 3.10 or higher + pip installation. Check the version with the following command:
 
 ```
 python3 --version
@@ -68,11 +68,7 @@ mkdir -p zat_ws/src && cd zat_ws/src
 git clone 'https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launcher.git'
 ```
 
-# Installation
-
-Follow the instructions to setup the system to run the complete pipeline.
-
-## Setup ROS2 packages
+# Setup ROS2 packages
 
 | Repository | Role |
 |---|---|
@@ -130,124 +126,119 @@ sudo apt install ros-humble-vision-msgs
 
 At this stage, all dependent repositories are downloaded and setup. However, other dependencies specific to each ROS2 package is not installed. Follow instructions in next section to install other dependencies.
 
-## Install ROS2 package specific dependencies
+# Install ROS2 package specific dependencies
 
 The entire pipeline can be run in 3 ways: 
 1. camera scenario pipeline
 2. wearable scenario pipeline
-3. full pipeline (both camera & wearable)
+3. Combined pipeline (both camera & wearable)
+
+
+## Wearable scenario pipeline dependencies
+
+To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
+
+<details>
+<summary> Suppored packages for wearable scenario pipeline </summary>
+
+### consor
+
+Consor is a repository which comprises of all sensor related ROS2 packages. To know more about the sensors, refer to << link to Sensors >>. Supported sensors are eSense, Movella and EmotiBit sensors.
+
+To install sensor dependencies follow the steps below:
+
+```
+cd $HOME
+cd zat_ws/src/consor/Sensors
+```
+
+> [!NOTE]
+> For Movella sensors you need to download the [Movella SDK](https://www.xsens.com/support/software-documentation). If you are not familiarized with Movella, check the [Movella Documentation](../pipeline) before running the `all sensor dependencies` or `Movella dependencies`.
+
+
+#### For running all the sensor dependencies installation:
+```
+./sensor_dependencies.sh
+```
+
+<details>
+
+<summary> Install dependencies only for a few supported sensors </summary>
+
+#### For running ONLY the Movella xSesns DOT sensors:
+```
+./sensor_dependencies.sh movella
+```
+
+#### For running ONLY the eSense sensors:
+```
+./sensor_dependencies.sh esense
+```
+
+#### For running ONLY the EmotiBit sensors:
+```
+./sensor_dependencies.sh emotibit
+```
+
+#### For running ONLY the OpenBCI sensors:
+```
+./sensor_dependencies.sh openbci
+```
+
+</details>
+</details>
+
+## Camera scenario pipeline dependencies
+
+To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
+
+<details>
+
+<summary> Supported packages for camera scenario pipeline </summary>
+
+### zat_perception
+
+Refer to the LibRealsense2 [installation](https://github.com/realsenseai/librealsense/blob/master/doc/distribution_linux.md) section for instructions to install required dependencies for the camera sensor.
+
+```
+# to install ROS wrapper for RealSense
+sudo apt install ros-humble-realsense2-camera
+
+pip install fer
+```
+
+```
+# install dependencies for zat_perception
+cd $HOME
+cd zat_ws/src/zat_perception
+pip install -r requirements.txt
+```
+
+### zat_rag
+
+```
+cd $HOME
+cd zat_ws/src/zat_rag
+pip install -r requirements.txt
+```
+
+#### zat_servers (zat_bridge)
+
+This package is required only if working with the QT robot.
+#### zat_bridge
+
+```
+sudo apt install mosquitto mosquitto-clients
+pip install paho-mqtt
+```
+
+</details>
 
 <br>
 
-1. To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
+## Combined pipeline
 
-    <details>
-    <summary> Suppored packages for wearable scenario pipeline </summary>
-
-    ### consor
-
-    Consor is a repository which comprises of all sensor related ROS2 packages. To know more about the sensors, refer to << link to Sensors >>. Supported sensors are eSense, Movella and EmotiBit sensors.
-
-    To install sensor dependencies follow the steps below:
-
-    ```
-    cd $HOME
-    cd zat_ws/src/consor/Sensors
-    ```
-
-    > [!NOTE]
-    > For Movella sensors you need to download the [Movella SDK](https://www.xsens.com/support/software-documentation). If you are not familiarized with Movella, check the [Movella Documentation](../pipeline) before running the `all sensor dependencies` or `Movella dependencies`.
-
-
-    #### For running all the sensor dependencies installation:
-    ```
-    ./sensor_dependencies.sh
-    ```
-
-    <details>
-
-    <summary> Install dependencies only for a few supported sensors </summary>
-
-    #### For running ONLY the Movella xSesns DOT sensors:
-    ```
-    ./sensor_dependencies.sh movella
-    ```
-
-    #### For running ONLY the eSense sensors:
-    ```
-    ./sensor_dependencies.sh esense
-    ```
-
-    #### For running ONLY the EmotiBit sensors:
-    ```
-    ./sensor_dependencies.sh emotibit
-    ```
-
-    #### For running ONLY the OpenBCI sensors:
-    ```
-    ./sensor_dependencies.sh openbci
-    ```
-
-    </details>
-    </details>
-
-<br>
-
-2. To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
-
-    <details>
-
-    <summary> Supported packages for camera scenario pipeline </summary>
-
-    ### zat_perception
-
-    ```
-    # To register the server’s public key
-    sudo mkdir -p /etc/apt/keyrings
-    curl -sSf https://librealsense.intel.com/Debian/librealsense.pgp | sudo tee /etc/apt/keyrings/librealsense.pgp > /dev/null
-
-    # to install HTTPS support
-    sudo apt-get install apt-transport-https
-
-    # to install REalSense drivers and libraries
-    sudo apt update
-    sudo apt install librealsense2-dkms
-    sudo apt install librealsense2=2.55.1-0~realsense.12474
-
-    # to install ROS wrapper for RealSense
-    sudo apt install ros-humble-realsense2-camera
-    ```
-
-    ```
-    # install dependencies for zat_perception
-    cd $HOME
-    cd zat_ws/src/zat_perception
-    pip install -r requirements.txt
-    ```
-
-    ### zat_rag
-
-    ```
-    cd $HOME
-    cd zat_ws/src/zat_rag
-    pip install -r requirements.txt
-    ```
-
-    #### zat_servers (zat_bridge)
-
-
-    #### zat_bridge
-
-    ```
-    sudo apt install mosquitto mosquitto-clients
-    pip install paho-mqtt
-    ```
-
-    </details>
-
-<br>
-
-3. To run both pipeline, camera and wearable scenario dependencies should be installed. 
+To run both pipeline, camera and wearable scenario dependencies should be installed. 
 
 <br>
 
@@ -273,10 +264,9 @@ sudo cmake --install .
 #### zat_http_server
 
 ```
-python -m build
-cd dist
-pip install zat_http_server-0.0.1-py3-none-any.whl
-zat_http_server
+cd $HOME
+pip install flask
+pip install flask_cors
 ```
 
 ### zat_user_interface
@@ -288,5 +278,57 @@ sudo apt install npm
 </details>
 
 <br>
+
+# Troubleshooting
+
+## Colcon build errors
+
+### Error while building zat_ros2_msgs
+
+```
+pip install lark catkin_pkg empy==3.3.4
+```
+```
+rm -rf build/ log/ install/
+colcon build
+```
+### Warning: pytest not found
+
+```
+pip install pytest
+```
+
+## zat_perception
+
+### pyyaml not installed
+
+```
+pip install pyyaml
+```
+
+### typeguard not installed
+
+```
+pip install typeguard
+```
+
+## zat_proxy
+
+### Errors installing 'cpr'
+
+In case of errors while installing 'cpr' package such as,
+- fatal: destination path 'cpr' already exists and is not an empty path
+- mkdir: cannot create directory 'build': File exists
+- Cmake Error: The source directory "/home/user" does not appear to contain CMakeLists.txt
+- CMake Error: Error processing file: /home/user/cpr/cmake_install.cmake
+
+These errors occurred because the folder 'cpr' and 'build' already exists. Run the following command:
+
+```
+cd build
+cmake .. -DCPR_USE_SYSTEM_CURL=ON
+cmake --build . --parallel
+sudo cmake --install .
+```
 
 To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>** and refer to **<< link to Section IV: Pipeline >>** for instructions on running the pipeline.
