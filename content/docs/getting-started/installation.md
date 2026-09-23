@@ -40,7 +40,8 @@ cd <YOUR_REPO_FOLDER>
 <!-- TODO: replace with actual repo URL -->
 
 ### 2. Install Dependencies
-
+Navigate to respective directory:
+cd src/zat_user_interface/control_panel/
 ```bash
 npm install
 ```
@@ -79,6 +80,8 @@ export const SERVER_CONFIG = {
 
 Start the development server:
 
+Navigate to respective directory:
+cd src/zat_user_interface/control_panel/
 ```bash
 npm start
 ```

@@ -20,6 +20,23 @@ ros2 launch session_manager session_manager.launch.py
 
 ## Step 2 — Launch the UI
 
+Navigate to respective directory:
+cd src/zat_user_interface/control_panel/
+
+
+Then run:
+```bash
+npm install
+```
+
+In case of dependency problems try:
+```bash
+npm install --force
+```
+
+## Starting
+
+Go to the respective directory and run:
 ```bash
 npm start
 ```
