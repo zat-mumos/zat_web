@@ -18,7 +18,7 @@ choco install hugo-extended
 ```
 # Linux
 ```
-sudo apt install hugo
+sudo snap install hugo
 ```
 
 # 4. Serve locally
