@@ -1,7 +1,7 @@
 ---
 title: "Scenarios"
 weight: 1
-bookCollapseSection: true
+bookCollapseSection: false
 ---
 
 # Scenarios
@@ -43,89 +43,74 @@ The steps required to build and source the workspace are provided in the games p
 
 ### 4.4 Runing the Pipeline
 
-After setting up and building the workspace, follow the steps below to run the complete language learning game pipeline.
+For more information on running the pipeline for this scenario, refer to Section **<< Link to Camera Pipeline >>** 
 
----
-1. Navigate to the workspace and source the ROS 2 environment:
-    ```
-    cd zat_ws
-    source install/setup.bash
-    ```
-2. To run the HTTP server
-
-    ```
-    cd zat_ws/src/zat_servers/zat_http_server/src
-    python -m zat_http_server.app
-    ```
-3. To launch the RealSense camera:
-    ```
-    ros2 launch realsense2_camera rs_launch.py camera_name:=<camera_name> serial_no:=<camera_id>
-    ```
-    example:
-    ```
-    ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=_234222303363
-    ```
-
-4. To run all the ROS2 components in the pipeline with **zat_launcher** use the bellow command:
-    ```
-    cd zat_ws
-    ros2 launch zat_launcher camera_sensor_launch.py
-    ```
-
-5. To run the user interface:
-    For the control panel: 
-
-    ```
-    cd zat_ws/src/zat_user_interface/control_panel
-    npm start
-    ```
-    For the  student user interface:
-
-    ```
-    cd zat_ws/src/zat_user_interface/language_learning
-    npm start
-    ```
 Once all components are running, the pipeline is fully operational. Students can interact with the game through the browser interface, while teachers monitor and manage sessions through the control panel.
 
 #### 4.5 Using the UI
 
-Once the pipeline is running, the game launches automatically in the browser. The teacher manages the game through the Control Panel, while students interact with the game interface.
+Once the pipeline is running, the game launches automatically in the browser. The teacher manages the game through the Control Panel, while students interact with the game interface. Instructions to navigate the UI for the teachers and students are mentioned below.
+
 
 {{<figure src="/images/home_page.png" alt="Components: home_page.png">}}
 When the application starts, the teacher is presented with the home page.
 
+<br>
+
 {{<figure src="/images/select_control.png" alt="Components: select_control.png">}}
 Select the *control* tab highlighted in the above image to go to the teacher's control panel
 
+<br>
+
 {{<figure src="/images/control_panel.png" alt="Components: control_panel.png">}}
-This image shows the control panel which the teacher can use to select the question list for the students, monitor the student's progress and score and also start, restart, and manage the game.
+This image shows the control panel which the teacher can use, to select the question list for the students and monitor the student's progress. It also displays the current score of the student. Additionally, the teacher can use the control panel to start, restart, and manage the game.
+
+<br>
 
 {{<figure src="/images/quiz_select.png" alt="Components: quiz_select.png">}}
-Select the *Question List*  drop down button to select the question list the student has to play with.
+Click on the drop-down *Question List* button to select the question list the student has to play with.
+
+<br>
 
 {{<figure src="/images/select_question.png" alt="Components: select_question.png">}}
-The example above shows Quiz Question List A being selected.
+The example above shows the question list A (*Quiz Questions A*) being selected.
+
+<br>
 
 {{<figure src="/images/quiz_selected.png" alt="Components: quiz_selected.png">}}
-The above images shows the page after selecting a question list. It displays the state of the game (currently idle as the start game has not been selected yet). The first question has also been shown. The image also shows the current status in the bottom "List selected quiz question a"
+After the question list is selected, the state of the game is displayed. The game state is currently idle as the game has not yet started. The first question that will be asked/shown to the student is also shown. The current status of the game is also shown at the bottom (current status is that the question list A has been selected).
+
+<br>
 
 {{<figure src="/images/start_button_pressed.png" alt="Components: start_button_pressed.png">}}
-Click the Start button to begin the game.
+Next, click on the **Start** button to begin the game.
+
+<br>
 
 {{<figure src="/images/language_learning_before_start.png" alt="Components: language_learning_before_start.png">}}
-Before the teacher starts the game, the student interface displays a blank waiting screen.
+In the beginning, student interface displays a blank waiting screen, until the teacher starts the game.
+
+<br>
 
 {{<figure src="/images/language_learing_game_started.png" alt="Components: language_learing_game_started.png">}}
-Once the game starts, students see the current question along with the available answer options.
+Once the game starts, students can see the questions along with the available answer options.
+
+<br>
 
 {{<figure src="/images/selection_of_answer.png" alt="Components: selection_of_answer.png">}}
-Students select the answer they believe is correct.
+Students can select the answer they believe is correct.
+
+<br>
 
 {{<figure src="/images/after_selecting_answer.png" alt="Components: after_selecting_answer.png">}}
-Based on the answer selected the the points will be updated in the controller page and the next question will be shown.
+Based on the answer selected by the student, the the points will be updated in the controller page for the teacher and the next question will be shown to the student and teacher.
+
+<br>
 
 {{<figure src="/images/language_completed.png" alt="Components: language_completed.png">}}
-After all the questions are answered by the students, the game will end and display their final score
+After all the questions are answered by the students, the game will end and the final score is shown to the student.
+
+<br>
 
 {{<figure src="/images/controller_game_selected.png" alt="Components: controller_game_selected.png">}}
-The teacher's control panel displays the final score after the student completes the quiz. From here, the teacher can click Restart to reset the game and begin a new session.
+The teacher's control panel also displays the final score after the student completes the quiz. On this control pangel, the teacher can click **Reset** to reset the game and begin a new session.
