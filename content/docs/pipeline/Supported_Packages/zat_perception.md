@@ -4,7 +4,7 @@ weight: 2
 bookCollapseSection: false
 ---
 
-# ROS2 package: [zat_perception](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_perception.git)
+# ROS2 package: [zat_perception](https://github.com/zat-mumos/zat_perception.git)
 
 This package includes all the ROS2 nodes related to perception. It has three main nodes which are used in this pipeline
 1. **zat_face_feature_detector**
@@ -20,7 +20,22 @@ This package includes all the ROS2 nodes related to perception. It has three mai
 - librealsense2
 
 
-To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation), to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation) and to install librealsense2 follow the steps mentioned in [librealsense2 installation](./game.md#####-3.1.1.4-librealsense2-Installation)
+To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](https://docs.ros.org/en/humble/Installation.html).
+
+ To install **zat_ros2_msgs** follow theses steps:
+ 
+ Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+ 
+ ```
+ # navigate to work space
+ cd $HOME
+ cd zat_ws/src
+
+ # git clone the package
+ git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+ 
+ ```
+ To install librealsense2 follow the steps mentioned in [librealsense2 installation](https://github.com/realsenseai/librealsense/blob/master/doc/distribution_linux.md)
 
 ## Tested Environment
 
@@ -62,9 +77,9 @@ Once the *zat_perception* package has been added to the src directory and the de
 
 ```
 # build and source the workspace
-
-cd ..
-colcon build --packages-select zat_perception
+cd $HOME
+cd zat_ws
+colcon build
 source install/setup.bash
 ```
 
@@ -74,9 +89,13 @@ To run the zat_perception nodes, the RealSense camera must always be launched fi
 
 Launch the realsense camera:
 ```
-ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=_234222303363
+ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=_<camera_id>
 
 ```
+{{< hint info >}}
+Update the `serial_no` according to your camera's serial number (It could be found on the Realsense camera)
+{{< /hint >}}
+
 ### 1. **zat_face_feature_detector**
 
 To run the `zat_face_feature_detector` node, follow the steps below. This node is used to detect facial features of a person.

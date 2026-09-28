@@ -4,7 +4,7 @@ weight: 2
 bookCollapseSection: false
 ---
 
-# ROS2 package: [zat_rag](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_rag.git)
+# ROS2 package: [zat_rag](https://github.com/zat-mumos/zat_rag.git)
 
 This package includes Retrieval-Augmented Generation for language learning scenario. This package is used to give feedback to the students based on their answers
 
@@ -12,7 +12,21 @@ This package includes Retrieval-Augmented Generation for language learning scena
  - ROS2 Humble
  - zat_ros2_msgs
 
- To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
+ To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](https://docs.ros.org/en/humble/Installation.html). 
+ 
+ To install **zat_ros2_msgs** follow theses steps:
+ 
+ Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+ 
+ ```
+ # navigate to work space
+ cd $HOME
+ cd zat_ws/src
+
+ # git clone the package
+ git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+ 
+ ```
 
 
  ## Tested Environment

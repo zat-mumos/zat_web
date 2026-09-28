@@ -4,7 +4,7 @@ weight: 2
 bookCollapseSection: false
 ---
 
-# ROS2 package: [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers.git)
+# ROS2 package: [zat_servers](https://github.com/zat-mumos/zat_servers.git)
 
 **zat_servers** is a ROS 2 package includes the servers and proxies used in this pipeline. 
 This package includes:
@@ -19,7 +19,21 @@ This package includes:
 - ROS2 Humble
 - zat_ros2_msgs
 
-To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
+To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](https://docs.ros.org/en/humble/Installation.html). 
+ 
+ To install **zat_ros2_msgs** follow theses steps:
+ 
+ Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+ 
+ ```
+ # navigate to work space
+ cd $HOME
+ cd zat_ws/src
+
+ # git clone the package
+ git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+ 
+ ```
 
 
 ## Installation
@@ -82,6 +96,7 @@ To install nlohmann-json (JSON for Modern C++):
 To install cpr (C++ Requests: Curl for People):
 
 ```
+  cd $HOME
   git clone https://github.com/libcpr/cpr.git
   cd cpr && mkdir build && cd build
   cmake .. -DCPR_USE_SYSTEM_CURL=ON
@@ -96,9 +111,9 @@ Follow the beloow mentioned steps to build and source the workspace after instal
 
 ```
 # build and source the workspace
-
-cd ..
-colcon build --packages-select zat_servers
+cd $HOME
+cd zat_ws
+colcon build
 source install/setup.bash
 ```
 
@@ -106,19 +121,20 @@ source install/setup.bash
 ### 1. To run zat_proxy
 
 As a ROS node:
-```console
+```
 ros2 run zat_proxy python_proxy
 ```
 
 With ROS launch:
-```console
+```
 ros2 launch zat_proxy ros_http_proxy.py
 ```
 
 ### 2. To run zat_http_server
 
-```console
-cd zat_was/src/zat_http_server/src
+```
+cd $HOME
+cd zat_ws/src/zat_http_server/src
 python -m zat_http_server.app
 ```
 ### 3. To run zat_bridge

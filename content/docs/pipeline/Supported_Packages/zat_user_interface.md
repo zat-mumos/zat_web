@@ -4,13 +4,17 @@ weight: 2
 bookCollapseSection: false
 ---
 
-# ROS2 package: [zat_user_interface](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_user_interface.git)
+# ROS2 package: [zat_user_interface](https://github.com/zat-mumos/zat_user_interface.git)
 This package maintains the front end part of the game pipeline. It includes to pages **control panel** webpage **Game Interface** webpage. 
 
 #### 3.2.2.1 Dependencies
  - npm package
 
- To install the npm package dependency follow the steps mentioned in [npm installation](.game.md#####-3.1.1.3-npm-Installation)
+ To install the npm package dependency:
+
+ ```
+ sudo apt install npm
+ ```
 
 #### 3.2.2.2. Tested Environment
 
@@ -25,12 +29,12 @@ To clone the repository
 # go to src in the workspace
 cd zat_ws/src
 # git clone the repository in src folder (if not already done)
-git clone https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_games.git
+git clone https://github.com/zat-mumos/zat_user_interface.git
 ```
 
 #### 3.2.2.4. Server Configuration
 
-This project uses a centralized configuration system to manage the server address. The configuration file is in: `control_panel/src/configs/config.js`.
+This project uses a centralized configuration system to manage the server address. The configuration file is in: `control_panel/src/configs/config.js` and `language_learning/src/configs/config.js`.
 Default Configuration (Local Development):
 ```
 export const SERVER_CONFIG = {

@@ -68,7 +68,7 @@ cd zat_ws/src
 
 After installing the dependencies and moving the release into the workspace the next step is to build the workspace, to do that follow the steps given bellow:
 
-1. 1. Navigate to the zat ws
+1. Navigate to the zat_ws
 ```
 cd $HOME
 cd zat_ws
@@ -91,6 +91,8 @@ source install/setup.bash
 
 Run the commands bellow to launch the combined pipeline
 
+Note: For every new terminal, make sure to navigate to the workspace `zat_ws` and source it with this command `source install/setup.bash`
+
 
 ## HTTP server
  To run the HTTP server run this command in a terminal:
@@ -98,12 +100,15 @@ Run the commands bellow to launch the combined pipeline
  ```
  cd $HOME
  cd zat_ws/src/zat_servers/zat_http_server/src
- python -m zat_http_server.app.py
+ python -m zat_http_server.app
  ```
 ## RealSense camera
-To launch the Realsense camera run this command in a terminal:
+To launch the Realsense camera run this command in a new terminal:
 ```
-ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=<camera_id>
+cd $HOME
+cd zat_ws/
+source install/setup.bash
+ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=_<camera_id>
 ```
 {{< hint info >}}
 Update the `serial_no` according to your camera's serial number (It could be found on the Realsense camera)
@@ -115,9 +120,12 @@ ros2 launch realsense2_camera rs_launch.py camera_name:=cam_1 serial_no:=_234222
 ```
 
 ## Launch file
-To run the launch file (after building and sourcing the workspace) use the bellow command in a terminal:
+To run the launch file (after building and sourcing the workspace) use the bellow command in a new terminal:
 
 ```
+cd $HOME
+cd zat_ws/
+source install/setup.bash
 ros2 launch zat_launcher pipeline.py
 ```
 
@@ -167,6 +175,8 @@ cd zat_ws/src/zat_user_interface/language_learning/
 # start the interface
 npm start
 ```
+> [!NOTE]
+>The language_learning intgerface will be a blank screen when initialised, Once the game is started from the controll >panel, the questions will be displayed
 
 
 # Troubleshooting
