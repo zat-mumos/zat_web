@@ -1,10 +1,11 @@
 ---
-title: "Game"
+title: "Camera Pipeline"
 weight: 2
 bookCollapseSection: false
 ---
 
-# Game Pipeline
+# Camera Pipeline
+The camera pipeline uses multiple packages from the ZAT MuMoS repostiory to run a German language learning game. 
 
 # Language Learning Game
 
@@ -106,9 +107,8 @@ source install/setup.bash
 ## ROS2 packages
 
 The list of ROS2 packagaes used in this pipeline includes:
-1. [zat_games](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_games.md)
-2. [zat_user_interface](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_user_interface.md)
-3. [zat_rag](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_rag.md)
-4. [zat_perception](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_perception.md)
-5. [zat_servers](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_servers.md)
-6. [zat_user_interface](/docs/pipeline/game_ros2packages/SupportedROSPkg/zat_user_interface.md)
+1. [zat_games](./docs/pipeline/Supported_Packages/zat_games.md)
+2. [zat_user_interface](./docs/pipeline/Supported_Packages/zat_user_interface.md)
+3. [zat_rag](./docs/pipeline/Supported_Packages/zat_rag.md)
+4. [zat_perception](./docs/pipeline/Supported_Packageszat_perception.md)
+5. [zat_servers](./docs/pipeline/Supported_Packages/zat_servers.md)

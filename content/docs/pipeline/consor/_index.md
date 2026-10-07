@@ -1,15 +1,19 @@
 ---
-title: "Consor"
+title: "Wearable Pipeline"
 weight: 2
 bookCollapseSection: false
 ---
+# Wearable Pipeline
+
+Wearable Pipeline uses the CONSOR repository from ZAT MuMoS to run multiple wearable sensors.
+
 # CONSOR
 
 Consor stands for 'Connectivity for Sensor Network'. The overall idea of this repository is to act as generalized middleware component mainly designed to connect different sensor drivers with a ROS Node on different modes of communication (such as Bluetooth, WiFi, etc.)
 <br>
 All supported sensors have a publisher that publishes the sensor data to specific ROS Topics. The steps to install dependencies and set up sensors that are supported by SensorKoffer is mentioned in this section.
 
-# Setting up consor
+# Setting up
 ## Requirements & Dependencies
 
 The Sensorkoffer is tested with [ROS2 Humble](https://docs.ros.org/en/humble/index.html). It can be installed using instructions from the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
@@ -103,9 +107,11 @@ Each sensor supported by the Sensorkoffer has a ROS2 package. The data acquired 
 
 | Sensor Name | ROS2 Package Name |
 | :---: | :---: |
-| EmotiBit | [emotibit_sdk](/docs/pipeline/consor/SupportedSensorsRosPkg/emotibit_sdk/#ros2-package-emotibit_sdk) |
-| eSense | [esense_pkg](/docs/pipeline/consor/SupportedSensorsRosPkg/esense_pkg/#ros2-package-esense_pkg)|
-| OpenBCI | [openbci_pkg](/docs/pipeline/consor/SupportedSensorsRosPkg/openbci_pkg/#ros2-package-openbci_pkg) |
+| EmotiBit | [emotibit_sdk](/docs/pipeline/Supported_Packages/ZAT-Wearables/emotibit_sdk.md)|
+| eSense | [esense_pkg](/docs/pipeline/Supported_Packages/ZAT-Wearables/esense_pkg.md)|
+| OpenBCI | [openbci_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/openbci_pkg.md) |
+| Movella | [movella_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/movella_pkg.md) |
+
 
 Refer to the respective sections for instructions on installation and usage.
 
