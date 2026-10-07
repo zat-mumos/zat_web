@@ -7,7 +7,7 @@ layout: landing
 # ZAT Project {anchor=false}
 A real-time sensor monitoring and recording interface.
 
-{{< button href="/docs/getting-started/installation/" >}}Get Started{{< /button >}}
+{{< button href="/docs/getting-started/" >}}Get Started{{< /button >}}
 
 </div>
 
