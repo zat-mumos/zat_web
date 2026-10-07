@@ -11,7 +11,7 @@ Each sensor sends 16 numbers:
 
 To capture motion, Movella sensors contain wireless IMU units and a dongle that connects them to a PC. They are also equipped with velcro straps for attaching them to the wrists, ankles and upper arms.
 
-# Hardware Requirements
+## Hardware Requirements
 
 A dedicated Host PC with the following characteristics is necessary to process the motion data:
 
@@ -21,7 +21,7 @@ A dedicated Host PC with the following characteristics is necessary to process t
 - Bluetooth 5.0 or higher (BLE required)
 - Administrator or sudo access to the system
 
-## Sensors Setup and Error Handling
+### Sensors Setup and Error Handling
 Our setup consist on connecting the Movella Dot sensors through Bluetooth to a PC. When connecting the sensors, consider the following:
 - Performance will decrease if the battery of the sensors drops below 20%. Before turning on the sensors, ensure they are charged. Under normal circumstances, a green LED will turn on when the battery is fully charged. If the battery is between 20% and 90%, the LED will fade in and out every two seconds. If the battery is less than 20%, a yellow LED will fade in and out every two seconds.
 - The sensors are no more than 4 meters away from the PC for a successful connection.
@@ -31,3 +31,8 @@ Our setup consist on connecting the Movella Dot sensors through Bluetooth to a P
 
 
 Further information related to Movella DOT sensors is provided in the [XSens Documentation](https://www.xsens.com/support/software-documentation). To find the manual scroll down to the "Xsens DOT" documentation and click the download in the subsection "Xsens DOT user manual". This document contains specifications, and detailed information to get started with the sensors.
+
+
+## Integration to the SensorKoffer pipeline
+
+To know more about running the ROS2 package for movella, check this [Section on Movella ROS2 package](../pipeline/Supported_Packages/ZAT%20Wearables/movella_pkg.md) in [Pipeline](../pipeline/_index.md).

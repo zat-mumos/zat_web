@@ -102,4 +102,4 @@ The respiration sensor is to be fitted on the belt worn across the chest or abdo
 
 ## Integration to the SensorKoffer pipeline
 
-To know more about running the ROS2 package for esense and the respective Android application, check section **<< link to zat_pipeline/consor/esense_pkg >>**
+To know more about running the ROS2 package for esense and the respective Android application, check this [Section on eSense ROS2 package](../pipeline/Supported_Packages/ZAT%20Wearables/esense_pkg.md) in [Pipeline](../pipeline/_index.md) 

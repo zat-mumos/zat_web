@@ -36,4 +36,4 @@ Refer to the [OpenBCI Getting Started page for EEG Setup](https://docs.openbci.c
 
 ## Integration to the SensorKoffer pipeline
 
-To know more about this setup, refer to **<< link to Section 04 - ZAT-Pipeline >>**
+To know more about running the ROS2 package for openBCI, check this [Section on OpenBCI ROS2 package](../pipeline/Supported_Packages/ZAT%20Wearables/openbci_pkg.md) in [Pipeline](../pipeline/_index.md).

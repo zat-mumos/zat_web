@@ -62,4 +62,5 @@ sudo apt install ros-humble-realsense2-camera
 
 ```
 ### Integration to the SensorKoffer pipeline
-To know more about this setup, refer to « link to Section 04 - ZAT-Pipeline »
+
+To know more about running the camera with the SensorKoffer, check the [Camera Pipeline](../pipeline/game/_index.md) in [Pipeline](../pipeline/_index.md).

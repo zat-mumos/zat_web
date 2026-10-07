@@ -42,4 +42,4 @@ To know more, refer to the [EmotiBit documentation](https://github.com/EmotiBit/
 
 ## Integration to the SensorKoffer pipeline
 
-To know more about this setup, refer to **<< link to Section 04 - ZAT-Pipeline >>**
+To know more about this setup, refer to this [Section on EmotiBit ROS2 package](../pipeline/Supported_Packages/ZAT%20Wearables/emotibit_sdk.md) in [Pipeline](../pipeline/_index.md)
