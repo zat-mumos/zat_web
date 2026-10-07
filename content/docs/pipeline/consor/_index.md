@@ -95,7 +95,7 @@ ros2 topic list
 ros2 topic echo  <ROS2 topic name>
 ```
 
-To visualise the data published, UI will have to be run. This is part of the wearable scenario pipeline which is described in detail in the [launcher](../launcher/zat_launchers.md) section.
+To visualise the data published, UI will have to be run. This is part of the wearable pipeline which is described in detail in the [launcher](../launcher/zat_launchers.md) section.
 
 # Supported Sensors & ROS2 packages
 

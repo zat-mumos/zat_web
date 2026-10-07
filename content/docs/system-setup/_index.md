@@ -129,17 +129,17 @@ At this stage, all dependent repositories are downloaded and setup. However, oth
 # Install ROS2 package specific dependencies
 
 The entire pipeline can be run in 3 ways: 
-1. camera scenario pipeline
-2. wearable scenario pipeline
+1. camera pipeline
+2. wearable pipeline
 3. Combined pipeline (both camera & wearable)
 
 
-## Wearable scenario pipeline dependencies
+## Wearable pipeline dependencies
 
-To run only wearable scenario pipeline, ensure the dependencies for the following packages are installed:
+To run only wearable pipeline, ensure the dependencies for the following packages are installed:
 
 <details>
-<summary> Suppored packages for wearable scenario pipeline </summary>
+<summary> Suppored packages for wearable pipeline </summary>
 
 ### consor
 
@@ -188,13 +188,13 @@ cd zat_ws/src/consor/Sensors
 </details>
 </details>
 
-## Camera scenario pipeline dependencies
+## Camera pipeline dependencies
 
-To run only camera scenario pipeline, ensure the dependencie for the following packages are installed:
+To run only camera pipeline, ensure the dependencie for the following packages are installed:
 
 <details>
 
-<summary> Supported packages for camera scenario pipeline </summary>
+<summary> Supported packages for camera pipeline </summary>
 
 ### zat_perception
 
@@ -238,14 +238,16 @@ pip install paho-mqtt
 
 ## Combined pipeline
 
-To run both pipeline, camera and wearable scenario dependencies should be installed. 
+To run both (camera and wearable) pipeline, all dependencies should be  installed. 
 
 <br>
 
-Further, the following packages are common for both scenarios. Their dependecies can be installed using the below-mentioned steps:
+## Common packages for both pipelines
+
+Further, the following packages are common for both pipelines. Their dependecies can be installed using the below-mentioned steps:
 <details>
 
-<summary> Common packages for both scenarios </summary>
+<summary> Common packages for both pipelines </summary>
 
 ### zat_servers
 
@@ -331,4 +333,4 @@ cmake --build . --parallel
 sudo cmake --install .
 ```
 
-To know more about the sensors supported by the project pipeline, refer to **<< link to Section III: Sensors >>** and refer to **<< link to Section IV: Pipeline >>** for instructions on running the pipeline.
+To know more about the sensors supported by the project pipeline, refer to [Sensors](../sensors/_index.md) and refer to [Pipeline](../pipeline/_index.md) for instructions on running the pipeline.

@@ -7,9 +7,9 @@ bookCollapseSection: true
 # Introduction
 The Rhine-Ruhr Center for Assistive Technologies ([ZAT Rhine-Ruhr](https://zat.nrw/)) is a multi-institutional collaboration between Rhine-Waal University of Applied Sciences, Niederrhein University of Applied Sciences, Bonn-Rhein-Sieg University of Applied Sciences, and the University of Duisburg-Essen, which focus on proactive adaptive solutions including assistive devices that support adaptability in work, housing, health, mobility, and education. 
 
-The MuMoS initiative originated from the ZAT project and aims to design, develop, and publicly release an open-source infrastructure for assistive technologies while ensuring compliance with data-protection regulations. MuMoS is designed for researchers, developers, and organizations working in assistive technologies and interactive human-robot applications, such as language learning.
+The MuMoS initiative originated from the ZAT project and aims to design, develop, and publicly release an open-source infrastructure for assistive technologies while ensuring compliance with data-protection regulations. MuMoS is designed for researchers, developers, and organizations working in assistive technologies and interactive human-robot applications.
 
-MuMoS comprises three main pipelines: the [Consor]()pipeline, the [Language Learning Game]() pipeline, and a [combined pipeline]() that integrates both components together. The Consor pipeline features a middleware designed to interconnect different wearable sensors enabling data acquisition and processing. The Language Learning Game delivers interactive activities with the QT Robot to support language learning, skill assessment, and real-time performance feedback.
+MuMoS provides implementations for three main pipelines: the [wearable pipeline](../pipeline/consor/_index.md), the [camera pipeline](../pipeline/game/_index.md), and a [combined pipeline](../pipeline/combined_pipeline/_index.md) that integrates both components together. The wearable pipeline features a middleware designed to interconnect different wearable sensors enabling data acquisition and processing. The camera pipeline delivers interactive activities to support language learning, skill assessment, and real-time performance feedback.
 
 ## Key Features and Benefits
 Our development offers:
@@ -22,14 +22,14 @@ Our development offers:
 MuMoS is released under the [GPL License](https://www.gnu.org/licenses/gpl-3.0.en.html). You are free to use, modify, and distribute this software in accordance with the license terms.
 
 ## Quick Links
-- [Pipeline]()
-- [System Setup]()
+- [Pipeline](../pipeline/_index.md)
+- [System Setup](../system-setup/_index.md)
 - Sensor-specific usage:
-	- [eSense]()
-	- [Xsens Movella DOT]()
-	- [EmotiBit]()
-	- [OpenBCI]()
-- [SROS Setup]()
-- [Contributions]()
+	- [eSense](../pipeline/supported_packages/zat_wearables/esense_pkg.md)
+	- [Xsens Movella DOT](../pipeline/supported_packages/zat_wearables/movella_pkg.md)
+	- [EmotiBit](../pipeline/supported_packages/zat_wearables/emotibit_sdk.md)
+	- [OpenBCI](../pipeline/supported_packages/zat_wearables/openbci_pkg.md)
+- [SROS Setup](../sros/_index.md)
+- [Contributions](../contributing/_index.md)
 
 
