@@ -202,12 +202,71 @@ cd $HOME
 pip install flask
 pip install flask_cors
 ```
+---
 
 ### zat_user_interface
 
+Before installing the Session Manager UI, make sure the following are available on your machine.
+
+#### System Requirements
+
+| Requirement | Minimum Version | Notes |
+|---|---|---|
+| Node.js | v18.0.0 | LTS version recommended |
+| npm | v9.0.0 | Comes bundled with Node.js |
+| Git | any recent version | For cloning the repository |
+| A modern browser | Chrome  / Firefox | Required for Plotly rendering |
+
+> **Tip:** You can check your installed versions by running `node -v` and `npm -v` in a terminal.
+
+#### Installing the UI
+
+##### 1. Install npm
 ```
 sudo apt install npm
 ```
+
+##### 2. Install dependencies for UI
+If running the wearable pipeline, navigate to `control panel` 
+```
+cd zat_ws/src/zat_user_interface/control_panel
+```
+
+or, if running the camera pipeline, navigate to `language_learning` 
+```
+cd zat_ws/src/zat_user_interface/language_learning
+```
+
+After navigating to the respective folder, do
+```
+npm install
+```
+This will install all required packages, including React, Plotly, and routing libraries.
+
+##### 3. Configure the Backend URL
+
+The UI reads the backend server address from a configuration file located at:
+
+```
+src/configs/config.js
+```
+
+Open this file and set `BASE_URL` to point to your running backend instance:
+
+```js
+export const SERVER_CONFIG = {
+  BASE_URL: "http://<YOUR_BACKEND_HOST>:<PORT>"
+};
+```
+
+For example, if your backend runs locally on port `8000`:
+
+```js
+export const SERVER_CONFIG = {
+  BASE_URL: "http://localhost:8000"
+};
+```
+> **Note:** If you are running the UI and backend on different machines, use the backend machine's IP address instead of `localhost`.
 
 </details>
 
@@ -264,5 +323,15 @@ cmake .. -DCPR_USE_SYSTEM_CURL=ON
 cmake --build . --parallel
 sudo cmake --install .
 ```
+
+## zat_user_interface
+
+### `npm install` fails with peer dependency errors
+
+Try running with the legacy peer deps flag:
+```bash
+npm install --legacy-peer-deps
+```
+
 
 To know more about the sensors supported by the project pipeline, refer to [Sensors](../sensors/_index.md) and refer to [Pipeline](../pipeline/_index.md) for instructions on running the pipeline.

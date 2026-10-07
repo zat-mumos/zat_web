@@ -7,7 +7,7 @@ weight: 2
 
 This page gives you a fast walkthrough of a typical session - from launching the app and connecting the sensors to recording and saving your data.
 
-Before getting started, please make sure all prerequisites are installed. Follow the steps in the [Installation page](./docs/getting-started/installation.md) to set up your environment.
+Before getting started, please make sure all prerequisites are installed. Follow the steps in the [Setting Up the System](../system-setup/_index.md) page to set up your environment.
 
 ## Launching the Pipelines
 
@@ -90,5 +90,5 @@ Click the red **STOP** button when your session is complete. The status message 
 
 ## What's Next?
 
-- Read the full [UI Guide](./docs/ui-guide/_index.md) for a detailed breakdown of every panel.
+- Read the full [UI Guide](./docs/ui-guide/_index.md) for a detailed breakdown of every panel and for steps to run the UI application.
 - To know more about the compatible sensors, read the [Sensors page](./docs/sensors/_index.md)
