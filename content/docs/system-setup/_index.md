@@ -1,12 +1,11 @@
 ---
-title: "System Setup"
+title: "Setting up the system"
 weight: 1
-bookCollapseSection: true
+bookCollapseSection: false
 ---
 
-<!-- # System Setup -->
 
-This section covers instructions to setup the pipeline for this project on a new system.
+This section covers instructions to setting up the pipeline for this project on a new system.
 
 
 # System requirements
@@ -17,58 +16,7 @@ This section covers instructions to setup the pipeline for this project on a new
 - Bluetooth 5.0 or higher (BLE required)
 - Administrator or **sudo** access to the system
 
-# Prerequisites
-- Git installation + Git identity configuration:
-
-```
-git config --global user.name "Your Full Name"
-git config --global user.email "your_email@example.com"
-```
-
-To verify the configuration use:
-```
-git config --global -list
-```
-- Python 3.10 or higher + pip installation. Check the version with the following command:
-
-```
-python3 --version
-sudo apt install python3-pip
-```
-- CMake installation
-
-```
-sudo apt install cmake
-```
-- ROS 2 Humble. Check distribution with:
-```
-echo $ROS_DISTRO
-```
-> [!TIP]
-> The instructions to install ROS2 Humble is on the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
-
-
-# SSH setup
-1. Generate SSH key for git
-2. Print the public key and copy it on the git ssh settings
-3. Verify in using:
-```
-ssh -T git@git.inf.h-brs.de
-```
-
-# Clone Repository (ZAT-Launcher)
-- Create a workspace folder (e.g. `zat_ws`)
-
-```
-mkdir -p zat_ws/src && cd zat_ws/src
-```
-
-- Create the zat-launcher repository (through HTTPS)
-```
-git clone 'https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launcher.git'
-```
-
-# Setup ROS2 packages
+# Set up ROS2 packages
 
 | Repository | Role |
 |---|---|
@@ -84,32 +32,16 @@ git clone 'https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_launch
 `zat_saver` (rosbag recording) is also cloned as a dependency — see the Saver Panel documentation for its web control panel.
 {{< /hint >}}
 
-```bash
-# The script clones all seven sibling repositories alongside it and installs the Python requirements.
-./dependencies.sh. 
-```
+These packages are included in the releases on the **<< link to releases page >>**.
 
-<details>
-
-<summary> To manually clone the repositories instead, run the commands: </summary>
-
-
-The below-mentioned commands are run by `dependencies.sh`. To manually clone the repositories, run them using the below commands:
-```bash
-cd ..
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_ros2_msgs.git
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_perception.git
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_servers.git
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_user_interface.git
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_games.git
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/consor
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_rag
-git clone git@git.inf.h-brs.de:zat-rhein-ruhr/mumos/zat_saver
-cd zat_launcher
-pip install -r requirements.txt
-```
-
-</details>
+- Download the .zip file from the releases page
+- Extract its contents. Rename the extracted folder to `src`
+- Create a ROS2 workspace. In a terminal, 
+    ```bash
+    cd $HOME
+    mkdir zat_ws
+    cd zat_ws
+    ```
 
 **Build the workspace**
 ```bash
@@ -124,7 +56,7 @@ sudo apt install ros-humble-vision-msgs
 ```
 {{< /hint >}}
 
-At this stage, all dependent repositories are downloaded and setup. However, other dependencies specific to each ROS2 package is not installed. Follow instructions in next section to install other dependencies.
+At this stage, all dependent repositories are downloaded and set up. However, other dependencies specific to each ROS2 package is not installed. Follow instructions in next section to install other dependencies.
 
 # Install ROS2 package specific dependencies
 
