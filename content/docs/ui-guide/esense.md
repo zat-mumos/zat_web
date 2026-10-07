@@ -5,7 +5,7 @@ weight: 4
 
 # eSense
 
-The eSense page displays live **temperature data** from the eSense earable sensor. It connects to a single device and plots a real-time temperature graph.
+The eSense page displays live **temperature data** from the eSense wearable sensor. It connects to a single device and plots a real-time temperature graph.
 
 {{< figure src="/images/EsensePanel.png" alt="Esense Panel" >}}
 
@@ -66,5 +66,5 @@ The UI deduplicates incoming data by comparing timestamps against the last recor
 - The device may take a few seconds after connection to begin sending valid temperature readings.
 
 **Temperature values look incorrect**
-- Ensure the earable is properly seated in the ear canal — a loose fit can cause inaccurate skin temperature readings.
+- Ensure the wearable is properly placed on the finger - a loose fit can cause inaccurate skin temperature readings.
 - Allow the sensor a brief warm-up period (typically 30–60 seconds) after placement before trusting the readings.
