@@ -53,7 +53,7 @@ Displays all four quaternion components — X, Y, Z, W — for each active senso
 Displays the linear acceleration along X, Y, and Z axes. Y-axis label: Acceleration
 
 {{< hint info >}}
-{{< figure src="/images/MovellaAcc.png" alt="Movella Panel Accelerometer" >}}
+{{< figure src="/images/MovellaAcc.PNG" alt="Movella Panel Accelerometer" >}}
 {{< /hint >}}
 
 ### Gyroscope
@@ -70,6 +70,7 @@ Displays the magnetic field strength along X, Y, and Z axes. Y-axis label: Magne
 {{< hint info >}}
 {{< figure src="/images/MovellaMagno.png" alt="Movella Panel Magnetometer" >}}
 {{< /hint >}}
+
 ---
 
 ## Collapsing and Expanding Panels
