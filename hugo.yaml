@@ -40,7 +40,7 @@ markup:
 menu:
   home:
     - name: "Documentation"
-      pageRef: "/docs/"
+      pageRef: "/docs/introduction/"
       weight: 10
 
 taxonomies:
