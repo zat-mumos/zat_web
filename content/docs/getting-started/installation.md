@@ -33,8 +33,8 @@ The UI communicates with a backend server for all sensor data and recording cont
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPO_URL>
-cd <YOUR_REPO_FOLDER>
+git clone https://github.com/zat-mumos/zat_user_interface.git
+cd zat_user_interface
 ```
 
 <!-- TODO: replace with actual repo URL -->
