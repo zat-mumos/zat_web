@@ -6,7 +6,7 @@ bookCollapseSection: false
 
 # Scenarios
 
-# 4. Language Learning Game scenario
+# Language Learning Game scenario
 
 The Language Learning Game scenario is designed to help users learn German through interactive gameplay. It integrates a web-based front end, ROS2 nodes, and backend services (RAG) to deliver an interactive language learning experience.
 
@@ -16,7 +16,7 @@ The repository includes two web pages:
 
 In this section, we will cover the installation process, required dependencies, and the steps needed to set up and run the complete Language Learning Game.
 
-### 4.1 Abstract structure of the pipeline
+## Abstract structure of the pipeline
 {{<figure src="/images/pipeline.png" alt="Components: pipeline">}}
 
 The figure above illustrates the high-level architecture of the Language Learning Game pipeline and the interaction between its main components.
@@ -25,7 +25,7 @@ The system requires one or two **Intel RealSense** to capture visual data from t
 
 The different software components communicate through **ROS2**, which acts as the central middleware of the system. Since the web-based applications communicate using HTTP, a proxy service **zat_servers** is used to bridge communication between the ROS 2 ecosystem and the HTTP-based frontend services. 
 
-### 4.2 Setup and Installation
+## Setup and Installation
 
 The steps to set up the workspace and the install the dependencies and building the workspace is mentioned in the games page in pipeline section.
 
@@ -33,7 +33,7 @@ The steps to set up the workspace and the install the dependencies and building 
 <br>
 >ROS2 packages such as *zat_rag*, *zat_servers* and *zat_perception*, require additional package-specific dependencies. Be sure to install these by following the installation instructions provided in each package's documentation within the pipeline.
 
-### 4.3 Building the workspace
+## Building the workspace
 
 The steps required to build and source the workspace are provided in the games page in pipeline section. Follow the instructions provided there to complete the build process.
 
@@ -41,13 +41,13 @@ The steps required to build and source the workspace are provided in the games p
 <br>
 >**Before running the pipeline, ensure that all listed ROS 2 packages in the Game Pipeline have their package-specific dependencies installed. Refer to each package's documentation for the required installation steps.**
 
-### 4.4 Runing the Pipeline
+## Runing the Pipeline
 
 For more information on running the pipeline for this scenario, refer to Section **<< Link to Camera Pipeline >>** 
 
 Once all components are running, the pipeline is fully operational. Students can interact with the game through the browser interface, while teachers monitor and manage sessions through the control panel.
 
-#### QT Robot
+## QT Robot
 
 If you are using a QT Robot, follow the instructions below to use the robot to provide feedback to the user while the game is running.
 
@@ -55,7 +55,7 @@ If you are using a QT Robot, follow the instructions below to use the robot to p
 > Follow the instructions in the [official LuxAI documentation](https://docs.luxai.com/docs/intro_code) to setup QT and connect QT to internet 
 
 
-#### Installation
+### Installation
 The MQTT broker and Paho-MQTT client must be installed on **both the QT Robot and the system running the other packages**.
 
 To install Mosquitto (MQTT) Broker:
@@ -83,7 +83,7 @@ sudo systemctl start mosquitto
 
 ```
 
-#### ROS1 in QT robot
+### ROS1 in QT robot
 In the QT trobot before building the workspace run this command
 
 ```
@@ -107,7 +107,7 @@ Important:
 When running the launch file, set the broker_ip parameter to the IP address of the QT robot, since the broker is hosted on it.
 {{< /hint >}}
 
-#### ROS2 in the System
+### ROS2 in the System
 TO run the ROS2 bridge as a ROS node in the system
 
 ```
@@ -125,7 +125,7 @@ Important:
 When running the launch file/node, set the broker_ip parameter with the IP address of QT robot.
 {{< /hint >}}
 
-####  Using the UI
+## Using the UI
 
 Once the pipeline is running, the game launches automatically in the browser. The teacher manages the game through the Control Panel, while students interact with the game interface. Instructions to navigate the UI for the teachers and students are mentioned below.
 
