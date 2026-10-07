@@ -43,26 +43,32 @@ The custom ROS messages required by the *movella_xSens_dot* are contained in the
 
 ### 1. Download Movella SDK
 - From [Xsens Software](https://www.xsens.com/support/software-documentation) under the Xsens DOT section, in the "Latest stable software - PC" subsection, and click on the Linux version
+
+    {{<figure src="/images/MovellaSDK_Webpage.png" alt="Webpage for Movella SDK">}}
+
 - Extract the Movella SDK package
-- Run “sudo ./<PC SDK Install Script Name>.sh”
-- Install extra dependencies using: “sudo apt-get install build-essential curl cmake libgfortran4 libxcb-xkb-dev libcurl4-openssl-dev libbluetooth-dev”
+- Run `sudo ./< PC SDK Install Script Name >.sh`
+- Install extra dependencies using: 
+    ```
+    sudo apt-get install build-essential curl cmake libgfortran4 libxcb-xkb-dev libcurl4-openssl-dev libbluetooth-dev
+    ```
 - Copy your Movella SDK so that the directory structure looks as follows:
 
-```
-zat_ws/src/consor/Sensors/movella_xSense_dot/movella_pkg/
-├── launch/              
-├── movella_pkg/
-│   ├── __init__.py
-│   ├── imu_batch_node.py
-│   ├── my_node.py
-│   ├── publisher_node_test.py
-│   └── (ADD MOVELLA SDK FILES HERE!)
-├── resource/              
-├── movella_dependencies.sh  
-├── package.xml
-├── setup.cfg
-├── setup.py
-```
+    ```
+    zat_ws/src/consor/Sensors/movella_xSense_dot/movella_pkg/
+    ├── launch/              
+    ├── movella_pkg/
+    │   ├── __init__.py
+    │   ├── imu_batch_node.py
+    │   ├── my_node.py
+    │   ├── publisher_node_test.py
+    │   └── (ADD MOVELLA SDK FILES HERE!)
+    ├── resource/              
+    ├── movella_dependencies.sh  
+    ├── package.xml
+    ├── setup.cfg
+    ├── setup.py
+    ```
 - For more information refer to [Movella DOT PC SDK Guide](https://base.xsens.com/s/article/Movella-DOT-PC-SDK-Guide?language=en_US)
 
 ### 2. Connect Movella DOT to Your PC via Bluetooth
