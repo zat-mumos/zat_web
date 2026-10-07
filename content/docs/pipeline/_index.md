@@ -1,6 +1,6 @@
 ---
 title: "Pipeline"
-weight: 1
+weight: 5
 bookCollapseSection: true
 ---
 

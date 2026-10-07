@@ -1,6 +1,6 @@
 ---
 title: "Camera Pipeline"
-weight: 2
+weight: 1
 bookCollapseSection: false
 ---
 

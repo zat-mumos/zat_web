@@ -1,6 +1,6 @@
 ---
 title: "Combined Pipeline"
-weight: 2
+weight: 3
 bookCollapseSection: false
 ---
 

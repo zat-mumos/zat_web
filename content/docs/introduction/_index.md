@@ -1,7 +1,7 @@
 ---
 title: "Introduction"
-weight: 1
-bookCollapseSection: true
+weight: 2
+bookCollapseSection: false
 ---
 
 # Introduction

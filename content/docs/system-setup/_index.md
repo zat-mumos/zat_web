@@ -1,6 +1,6 @@
 ---
-title: "Setting up the system"
-weight: 1
+title: "Setting Up the System"
+weight: 3
 bookCollapseSection: false
 ---
 

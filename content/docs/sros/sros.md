@@ -1,3 +1,8 @@
+---
+title: "SROS"
+weight: 8
+bookCollapseSection: false
+---
 # SROS Information
 
 SROS is a DDS-Security integration built into ROS 2 that enhances security by implementing a Service Plugin Interface (SPI) architecture. This integration currently includes the following components:

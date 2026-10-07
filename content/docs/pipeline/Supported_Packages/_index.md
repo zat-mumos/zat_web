@@ -1,6 +1,6 @@
 ---
 title: "Required ROS2 Packages"
-weight: 2
+weight: 6
 bookCollapseSection: true
 ---
 
