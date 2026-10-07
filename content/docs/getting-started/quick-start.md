@@ -20,13 +20,30 @@ ros2 launch session_manager session_manager.launch.py
 
 ## Step 2 — Launch the UI
 
+Navigate to respective directory:
+cd src/zat_user_interface/control_panel/
+
+
+Then run:
+```bash
+npm install
+```
+
+In case of dependency problems try:
+```bash
+npm install --force
+```
+
+## Starting
+
+Go to the respective directory and run:
 ```bash
 npm start
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-{{< figure src="/images/HomeScreen.jpg" alt="Home Screen" >}}
+{{< figure src="/images/HomeScreen.png" alt="Home Screen" >}}
 
 
 ## Step 3 — Check Your Sensors
@@ -47,7 +64,7 @@ Navigate to **Saver Panel** from the side menu.
 2. Check the topics you want to record. Leave all boxes unchecked to record **everything**.
 3. Click **Send** to apply your selection.
 
-{{< figure src="/images/SaverPanel.jpg" alt="Saver Panel" >}}
+{{< figure src="/images/SaverPanel.png" alt="Saver Panel" >}}
 
 
 ## Step 5 — Start Recording

@@ -7,7 +7,7 @@ weight: 3
 
 The EmotiBit page displays live biometric data streamed from the **EmotiBit wearable sensor**. The available data streams are discovered automatically from the backend — the UI adapts to whatever the device is currently publishing.
 
-{{< figure src="/images/EmotiBitPanel.jpg" alt="EmotiBit Panel" >}}
+{{< figure src="/images/EmotiBitPanel.png" alt="EmotiBit Panel" >}}
 
 ---
 
@@ -39,7 +39,7 @@ The streams displayed depend on what the EmotiBit device and backend are publish
 Some streams carry multiple channels (for example, Accelerometer has X, Y, and Z). Each channel is drawn as a separate coloured line within the same panel.
 
 {{< hint info >}}
-Screenshot placeholder — Accelerometer panel showing three coloured lines for X, Y, Z
+{{< figure src="/images/EmotiBitPanelAcc.png" alt="EmotiBit Panel" >}}
 {{< /hint >}}
 
 ---
@@ -69,7 +69,7 @@ All panels are expanded by default when the page loads.
 
 At the bottom of the page is a checkbox row — one per stream. Use these to **show or hide entire streams** across all graphs at once.
 
-{{< figure src="/images/EmotiBitToggle.jpg" alt="EmotiBit Toggel" >}}
+{{< figure src="/images/EmotiBitToggle.png" alt="EmotiBit Toggel" >}}
 
 
 | Control | Effect |

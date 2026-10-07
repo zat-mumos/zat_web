@@ -8,7 +8,7 @@ weight: 2
 The Movella Sensors page displays live orientation and motion data streamed from up to **five Movella IMU sensors** simultaneously. Data is fetched from the backend every 500 ms and plotted in real time.
 
 {{< hint info >}}
- *Screenshot placeholder — Movella Sensors page with all panels expanded and data streaming
+{{< figure src="/images/MovellaPanel.png" alt="Movella Panel" >}}
 {{< /hint >}}
 
 ---
@@ -27,25 +27,13 @@ Each panel can be expanded or collapsed individually by clicking its header. Thi
 
 Displays the roll angle (rotation around the X axis) in degrees for each active sensor over time.
 
-{{< hint info >}}
- Screenshot placeholder — Roll panel expanded, showing live lines for multiple sensors
-{{< /hint >}}
-
 ### Pitch
 
 Displays the pitch angle (rotation around the Y axis) in degrees.
 
-{{< hint info >}}
- Screenshot placeholder — Pitch panel
-{{< /hint >}}
-
 ### Yaw
 
 Displays the yaw angle (rotation around the Z axis) in degrees.
-
-{{< hint info >}}
- Screenshot placeholder — Yaw panel
-{{< /hint >}}
 
 > All three Euler angle panels share the same Y-axis label: Angle (degree). The X axis shows wall-clock time formatted as `HH:MM:SS`.
 
@@ -54,8 +42,9 @@ Displays the yaw angle (rotation around the Z axis) in degrees.
 Displays all four quaternion components — X, Y, Z, W — for each active sensor on a single graph. Each component is drawn as a separate line.
 
 {{< hint info >}}
- Screenshot placeholder — Quaternions panel with four lines per sensor visible
+{{< figure src="/images/MovellaPanelQuat.png" alt="Movella Panel Quaternions" >}}
 {{< /hint >}}
+
 
 > Quaternion values are dimensionless and range from −1 to +1.
 
@@ -64,7 +53,7 @@ Displays all four quaternion components — X, Y, Z, W — for each active senso
 Displays the linear acceleration along X, Y, and Z axes. Y-axis label: Acceleration
 
 {{< hint info >}}
- Screenshot placeholder — Accelerometer panel
+{{< figure src="/images/MovellaAcc.png" alt="Movella Panel Accelerometer" >}}
 {{< /hint >}}
 
 ### Gyroscope
@@ -72,17 +61,15 @@ Displays the linear acceleration along X, Y, and Z axes. Y-axis label: Accelerat
 Displays the angular velocity around X, Y, and Z axes. Y-axis label: Angular Velocity.
 
 {{< hint info >}}
- Screenshot placeholder — Gyroscope panel
+{{< figure src="/images/MovellaGyro.png" alt="Movella Panel Gyroscope" >}}
 {{< /hint >}}
-
 ### Magnetometer
 
 Displays the magnetic field strength along X, Y, and Z axes. Y-axis label: Magnetic Field.
 
 {{< hint info >}}
- Screenshot placeholder — Magnetometer panel
+{{< figure src="/images/MovellaMagno.png" alt="Movella Panel Magnetometer" >}}
 {{< /hint >}}
-
 ---
 
 ## Collapsing and Expanding Panels
@@ -100,7 +87,8 @@ All panels start expanded by default when the page loads.
 
 At the bottom of the page is a row of checkboxes — one per sensor. Use these to show or hide individual sensors across all graphs simultaneously.
 
-{{< hint info >}} Screenshot placeholder — Sensor toggle bar with some sensors unchecked
+{{< hint info >}}
+{{< figure src="/images/MovellaToggle.png" alt="Movella Panel toggles" >}}
 {{< /hint >}}
 
 | Control                   | Effect |

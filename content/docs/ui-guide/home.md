@@ -8,7 +8,7 @@ weight: 1
 The Home screen is the default landing page displayed when you first open the Session Manager.
 
 
-{{< figure src="/images/HomeScreen.jpg" alt="Home screen" >}}
+{{< figure src="/images/HomeScreen.png" alt="Home screen" >}}
 
 
 ## What You See
