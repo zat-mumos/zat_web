@@ -5,7 +5,7 @@ bookCollapseSection: false
 ---
 # ROS2 package: [zat_games](https://github.com/zat-mumos/zat_games.git)
 
-**zat_games** is a ROS2 packages which includes the implementation of game logics in the pipeline.It is responsible for managing quiz questions and maintaining the scoring system throughout the gameplay.
+**zat_games** is a ROS2 packages which includes the implementation of game logics in the pipeline. It is responsible for managing quiz questions and maintaining the scoring system throughout the gameplay.
 
 ## Dependencies
 For the **zat_games** package the dependencies are listed below:
