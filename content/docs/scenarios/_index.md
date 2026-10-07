@@ -47,7 +47,85 @@ For more information on running the pipeline for this scenario, refer to Section
 
 Once all components are running, the pipeline is fully operational. Students can interact with the game through the browser interface, while teachers monitor and manage sessions through the control panel.
 
-#### 4.5 Using the UI
+#### QT Robot
+
+If you are using a QT Robot, follow the instructions below to use the robot to provide feedback to the user while the game is running.
+
+> [!Note]
+> Follow the instructions in the [official LuxAI documentation](https://docs.luxai.com/docs/intro_code) to setup QT and connect QT to internet 
+
+
+#### Installation
+The MQTT broker and Paho-MQTT client must be installed on **both the QT Robot and the system running the other packages**.
+
+To install Mosquitto (MQTT) Broker:
+
+```
+  sudo apt install mosquitto mosquitto-clients
+```
+To install Paho-MQTT client:
+```
+ pip install paho-mqtt
+```
+
+
+1. Create a workspace in QT robot's NUC and move the `zat_servers` package to the workspace
+
+```
+mkdir zat_ws
+```
+
+2. Enable and start the MQTT server in both the QT robot and the system:
+
+```
+sudo systemctl enable mosquitto
+sudo systemctl start mosquitto
+
+```
+
+#### ROS1 in QT robot
+In the QT trobot before building the workspace run this command
+
+```
+cd $HOME
+cd zat_ws/src
+rm -rf zat_servers/zat_bridge/ros1/zat_mqtt_ros1/COLCON_IGNORE
+```
+
+To run ROS1 bridge as a ROS node:
+
+```
+rosrun zat_mqtt_ros1 zat_mqtt_ros1.py
+```
+To run with ROS launch:
+```
+  roslaunch zat_mqtt_ros1 mqtt_bridge.launch
+```
+
+{{< hint info >}}
+Important:
+When running the launch file, set the broker_ip parameter to the IP address of the QT robot, since the broker is hosted on it.
+{{< /hint >}}
+
+#### ROS2 in the System
+TO run the ROS2 bridge as a ROS node in the system
+
+```
+ ros2 run zat_mqtt_ros2 zat_mqtt_ros2
+```
+
+To run with ROS launch
+
+```
+ ros2 launch zat_mqtt_ros2 mqtt_bridge_launch.py
+```
+
+{{< hint info >}}
+Important:
+When running the launch file/node, set the broker_ip parameter with the IP address of QT robot.
+{{< /hint >}}
+
+####  Using the UI
 
 Once the pipeline is running, the game launches automatically in the browser. The teacher manages the game through the Control Panel, while students interact with the game interface. Instructions to navigate the UI for the teachers and students are mentioned below.
 
