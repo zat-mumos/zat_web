@@ -1,5 +1,5 @@
 ---
-title: "EmotiBit"
+title: "Emotibit"
 weight: 1
 bookCollapseSection: false
 ---

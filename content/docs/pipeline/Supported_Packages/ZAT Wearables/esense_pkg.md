@@ -1,5 +1,5 @@
 ---
-title: "eSense"
+title: "Esense"
 weight: 1
 bookCollapseSection: false
 ---

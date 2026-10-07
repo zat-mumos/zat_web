@@ -1,5 +1,5 @@
 ---
-title: "Movella xSens Dot"
+title: "Movella"
 weight: 2
 bookCollapseSection: false
 ---

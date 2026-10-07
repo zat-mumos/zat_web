@@ -1,5 +1,5 @@
 ---
-title: "OpenBCI"
+title: "Openbci"
 weight: 1
 bookCollapseSection: false
 ---
