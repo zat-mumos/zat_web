@@ -97,6 +97,9 @@ colcon build
 source install/setup.bash
 ```
 
+## Game Scenario
+To learn how to play the language learning game and navigate the frontend during gameplay, read the [Language learning game scenario](./docs/scenarios/language_learning_scenario/_index.md)
+
 ## Troubleshooting
 
 - **If the build fails due to missing ‘vision_msgs’**: 
