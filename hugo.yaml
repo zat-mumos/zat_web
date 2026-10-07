@@ -42,15 +42,6 @@ menu:
     - name: "Documentation"
       pageRef: "/docs/"
       weight: 10
-    - name: "Github"
-      url: "https://github.com/BehrouzGhamkhar/zat_web"
-      weight: 20
-
-  # before: []
-  after:
-    - name: "Github"
-      url: "https://github.com/BehrouzGhamkhar/zat_web"
-      weight: 10
 
 taxonomies:
   tag: tags

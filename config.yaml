@@ -2,7 +2,7 @@ baseURL: http://0.0.0.0:1313/
 title: Downloads
 theme: hugo-book
 
-copyright: "This is a copyright placeholder"
+copyright: "© 2026 Hochschule Bonn-Rhein-Sieg"
 
 # Book configuration
 disablePathToLower: true
@@ -42,15 +42,7 @@ menu:
     - name: "Documentation"
       pageRef: "/docs/"
       weight: 10
-    - name: "Github"
-      url: "https://github.com/BehrouzGhamkhar/zat_web"
-      weight: 20
 
-  # before: []
-  after:
-    - name: "Github"
-      url: "https://github.com/BehrouzGhamkhar/zat_web"
-      weight: 10
 
 taxonomies:
   tag: tags
