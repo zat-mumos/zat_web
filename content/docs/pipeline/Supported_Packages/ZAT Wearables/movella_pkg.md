@@ -7,7 +7,7 @@ bookCollapseSection: false
 
 # ROS2 Package: movella_xSens_dot
 
-This ROS2 package provides an integration mechanism for working with Movella Xsens Dot Sensors and the Proxy server.
+This ROS2 package provides an integration mechanism for working with Movella Xsens Dot Sensors and the Proxy server. It is included in the [consor](https://github.com/zat-mumos/consor) repository.
  
 The Movella sensors provide data from the following streams:
 - linear acceleration
@@ -34,7 +34,7 @@ git config --global user.email "your_email@example.com"
 - Movella SDK. This package lets you connect Movella DOT IMU sensors and stream their data (orientation, acceleration, gyroscope, etc.)
 
 ## Dependencies
-The custom ROS messages required by the *movella_xSens_dot* are contained in the [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) repository. This is included in the releases.
+The custom ROS messages required by the *movella_xSens_dot* are contained in the [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs.git) repository. This is included in the releases.
 
 ## Movella First Connection
 
@@ -84,7 +84,7 @@ Our setup consist on connecting the Movella Dot sensors throguh Bluetooth to the
 3. Follow the 'Installation and Usage' section to connect your Movella DOT to your PC. When the sensors are connected and ready for use, they will blink green once every 10 seconds
 
 > [!TIP]
-> If you see a different LED behavior during this process, consult the [Xsens DOT  user manual](https://www.xsens.com/support/software-documentation).
+> If you see a different LED behavior during this process, consult the **Xsens DOT  user manual** which can be found on the [Xsens webpage](https://www.xsens.com/support/software-documentation). Refer to the [Movella](docs/sensors/movella/#sensors-setup-and-error-handling) page in [Sensors](docs/sensors/_index.md) section for information on finding the user manual.
 
  
 ## Installation and Usage

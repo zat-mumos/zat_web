@@ -6,8 +6,7 @@ bookCollapseSection: false
 
 # ROS2 package: esense_pkg
 
-The **esense_pkg** is the ROS2 package that integrates eSense sensors to the SensorKoffer. 
-The supported eSense sensors and their usage are mentioned on **<< link to sensors webpage >>**. 
+The **esense_pkg** is the ROS2 package that integrates eSense sensors to the SensorKoffer. It is included in the [consor](https://github.com/zat-mumos/consor) repository. The supported eSense sensors and their usage are mentioned on the [Esense](../../../sensors/esense.md) page in the [Sensors](../../../sensors/_index.md) section.
 
 ## Hardware Setup
 
@@ -17,7 +16,7 @@ The eSense sensors are physically connected to the Android device using a USB-C 
 
 ## Requirements/Dependencies 
 
-The custom ROS messages required by the *esense_pkg* are contained in the [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) repository. This is included in the releases. Another dependency is the [pylsl](https://github.com/labstreaminglayer/pylsl) library which enables communication via LSL. **pylsl** is dependent on the [liblsl](https://github.com/sccn/liblsl) library. The **liblsl** library can be installed using a conda environment or directly via the source code (.deb) from the [liblsl releases page](https://github.com/sccn/liblsl/releases). The steps to install these dependencies are mentioned in the next section.
+The custom ROS messages required by the *esense_pkg* are contained in the [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs) repository. This is included in the releases. Another dependency is the [pylsl](https://github.com/labstreaminglayer/pylsl) library which enables communication via LSL. **pylsl** is dependent on the [liblsl](https://github.com/sccn/liblsl) library. The **liblsl** library can be installed using a conda environment or directly via the source code (.deb) from the [liblsl releases page](https://github.com/sccn/liblsl/releases). The steps to install these dependencies are mentioned in the next section.
 
 Moreover, LSL requires WiFi connectivity to communicate between the linux system and the Android device. Hence, it is imperative that the Android device and the linux system are both connected to the same WiFi/Network.
 
@@ -88,7 +87,7 @@ conda install -c conda-forge liblsl
 
 ### Setup the Sensor
 
-Connect the sensor to the Android device as mentioned in the previous **<< link to Section (III. Sensors) >>**.
+Set up the sensor with the Android device as mentioned on the [Esense](../../../sensors/esense.md) page in the [Sensors](../../../sensors/_index.md) section.
 
 ### Run the ROS2 package: esense_pkg
 
@@ -102,7 +101,7 @@ Based on how the **liblsl** was installed, the execution instructions for the es
 
 **liblsl** is a requirement for the **pylsl** library. However, **liblsl** is not found outside the conda environment, causing errors when running the ROS node. Hence, the path to the liblsl library should be exported and added to the environment variable *LD_LIBRARY_PATH* so that ROS is able it while running the ROS node.
 
-Run the **find** command to get the path where the *liblsl* library is installed. The path returned is for example: */home/<user>/anaconda3/envs/<environment-name>/lib/liblsl.so*
+Run the **find** command to get the path where the *liblsl* library is installed. The path returned is for example: */home/\<user\>/anaconda3/envs/<environment-name>/lib/liblsl.so*
 ```
 find / -name "liblsl.so*" 2>/dev/null
 ``` 

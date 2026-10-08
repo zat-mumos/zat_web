@@ -4,7 +4,7 @@ weight: 2
 bookCollapseSection: false
 ---
 
-# ROS2 package: [zat_launcher](https://git.inf.h-brs.de/zat-rhein-ruhr/mumos/zat_launcher.git) 
+# ROS2 package: [zat_launcher](https://github.com/zat-mumos/zat_launcher.git) 
 
 `zat_launcher` is the **master switchboard** of the ZAT sensor box. It is a ROS 2 Humble package with no logic of its own - instead it **includes the right combination of nodes** for whichever scenario you're running, camera-based or wearable-based, and exposes a single command to bring the whole pipeline up.
 
@@ -18,13 +18,13 @@ The package orchestrates seven sibling repositories rather than shipping the sen
 
 | Repository | Role |
 |---|---|
-| [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) | Custom ROS message definitions shared across the pipeline |
-| [zat_perception](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_perception) | Face features, pose, emotion, and engagement estimation |
-| [zat_servers](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_servers) | HTTP server, ROS1↔ROS2 bridge, and proxy node |
-| [zat_user_interface](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_user_interface) | Control panel and language-learning game front ends |
-| [zat_games](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_games) | Quiz logic and scoring for the language-learning game |
-| [zat_rag](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_rag) | Retrieval-augmented feedback on learner answers |
-| [consor](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/consor) | Middleware connecting wearable sensor drivers to ROS topics |
+| [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs.git) | Custom ROS message definitions shared across the pipeline |
+| [zat_perception](../Supported_Packages/zat_perception.md) | Face features, pose, emotion, and engagement estimation |
+| [zat_servers](../Supported_Packages/zat_servers.md) | HTTP server, ROS1↔ROS2 bridge, and proxy node |
+| [zat_user_interface](../Supported_Packages/zat_user_interface.md) | Control panel and language-learning game front ends |
+| [zat_games](../Supported_Packages/zat_games.md) | Quiz logic and scoring for the language-learning game |
+| [zat_rag](../Supported_Packages/zat_rag.md) | Retrieval-augmented feedback on learner answers |
+| [consor](../Supported_Packages/ZAT%20Wearables/_index.md) | Middleware connecting wearable sensor drivers to ROS topics |
 
 {{< hint info >}}
 `zat_saver` (rosbag recording) is also cloned as a dependency — see the Saver Panel documentation for its web control panel.

@@ -28,7 +28,7 @@ ROS 2 Humble serves as the middleware for communication between the different co
 
 ## zat_ros2_msgs Installation
 
-[zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) contains the custom ROS 2 message definitions used by the Language Learning Game. You can download the repository from the  release and move it to your workspace or you could git clone and build this repository in your ROS 2 workspace before running the game.
+[zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs) contains the custom ROS 2 message definitions used by the Language Learning Game. You can download the repository from the  release and move it to your workspace or you could git clone and build this repository in your ROS 2 workspace before running the game.
 
 ## npm Installation
 
@@ -47,7 +47,7 @@ librealsense2 is a ROS wrapper for the Realsense camera. To install the package,
 
 Here are the instructions for setting up the ROS workspace and downloading the repositories required to run the pipeline
 
-Start by downloading the latest release from the « release_link ».
+Start by downloading the latest release from the **« releases link »**.
 
 Follow the instructions below to setup the ROS2 workspace after downloading the latest release (if the workspace is already setup just move the downloaded reales to the `src` folder and move to [building_the_ workspace](./_index.md#building-the-workspace) :
 
@@ -201,7 +201,7 @@ This table lists the packages used in the combined pipeline. For more informatio
 | [esense_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/esense_pkg.md) | ROS2 package that integrates the eSense sensors to the pipeline |
 | [movella_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/movella_pkg.md) | ROS2 package that integrates the Movella sensors to the pipeline |
 | [openbci_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/openbci_pkg.md) | ROS2 package that integrates the OpenBCI to the pipeline |
-| [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) | Custom ROS message definitions shared across the pipeline |
+| [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs.git) | Custom ROS message definitions shared across the pipeline |
 
 {{< hint info >}}
 `zat_saver` (rosbag recording) is also cloned as a dependency — see the Saver Panel documentation for its web control panel.

@@ -6,7 +6,7 @@ bookCollapseSection: false
 
 # ROS2 package: emotibit_sdk
 
-The **emotibit_sdk** is the ROS2 package that integrates the EmotiBit sensors to the SensorKoffer. 
+The **emotibit_sdk** is the ROS2 package that integrates the EmotiBit sensors to the SensorKoffer. It is included in the [consor](https://github.com/zat-mumos/consor) repository. 
 
 The EmotiBit sensors provide data from the following streams:
 
@@ -25,7 +25,7 @@ The SensorKoffer communicates with the EmotiBit sensors using [BrainFlow](https:
 
 ## Requirements & Dependencies
 
-The custom ROS messages required by the *emotibit_sdk* are contained in the [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) repository. This is included in the releases. Another dependency is [BrainFlow](https://brainflow.org/) which enables the system to connect to the EmotiBit sensor. Since BrainFlow requires WiFi/network to communicate with the sensor, it is imperative that the EmotiBit sensor and linux system are connected to the same WiFi. The documentation for Brainflow can be found on [BrainFlow's Documentation](https://brainflow.readthedocs.io/en/stable/index.html) webpage.
+The custom ROS messages required by the *emotibit_sdk* are contained in the [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs.git) repository. This is included in the releases. Another dependency is [BrainFlow](https://brainflow.org/) which enables the system to connect to the EmotiBit sensor. Since BrainFlow requires WiFi/network to communicate with the sensor, it is imperative that the EmotiBit sensor and linux system are connected to the same WiFi. The documentation for Brainflow can be found on [BrainFlow's Documentation](https://brainflow.readthedocs.io/en/stable/index.html) webpage.
 
 1. zat_ros2_msgs
 2. BrainFlow

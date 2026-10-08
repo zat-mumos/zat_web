@@ -11,8 +11,8 @@ The SensorKoffer supports multiple sensors. This section provides detailed infor
 ### Supported Sensors
 
 The SensorKoffer currently supports the following sensors:
-1. [eSense](/docs/sensors/esense/#esense-sensor)
-2. [Movella]((/docs/sensors/movella))
-3. [EmotiBit](/docs/sensors/emotibit/#emotibit-sensor)
-4. [OpenBCI](/docs/sensors/openbci/#openbci-sensor)
+1. [eSense](/docs/sensors/esense.md)
+2. [Movella](/docs/sensors/movella.md)
+3. [EmotiBit](/docs/sensors/emotibit.md)
+4. [OpenBCI](/docs/sensors/openbci.md)
 5. [Realsense_camera](/docs/sensors/realsense.md)

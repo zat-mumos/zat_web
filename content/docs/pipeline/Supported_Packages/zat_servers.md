@@ -21,19 +21,19 @@ This package includes:
 
 To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](https://docs.ros.org/en/humble/Installation.html). 
  
- To install **zat_ros2_msgs** follow theses steps:
+To install **zat_ros2_msgs** follow theses steps:
  
- Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+- Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
  
- ```
- # navigate to work space
- cd $HOME
- cd zat_ws/src
+  ```
+  # navigate to work space
+  cd $HOME
+  cd zat_ws/src
 
- # git clone the package
- git clone https://github.com/zat-mumos/zat_ros2_msgs.git
- 
- ```
+  # git clone the package
+  git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+
+  ```
 
 
 ## Installation
@@ -117,7 +117,7 @@ colcon build
 source install/setup.bash
 ```
 
-## 3.2.5.4 Usage
+## Usage
 ### 1. To run zat_proxy
 
 As a ROS node:

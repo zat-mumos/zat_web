@@ -22,19 +22,17 @@ This package includes all the ROS2 nodes related to perception. It has three mai
 
 To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](https://docs.ros.org/en/humble/Installation.html).
 
- To install **zat_ros2_msgs** follow theses steps:
- 
- Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
- 
- ```
- # navigate to work space
- cd $HOME
- cd zat_ws/src
+To install **zat_ros2_msgs** follow theses steps: 
+- Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+    ```
+    # navigate to work space
+    cd $HOME
+    cd zat_ws/src
 
- # git clone the package
- git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+    # git clone the package
+    git clone https://github.com/zat-mumos/zat_ros2_msgs.git
  
- ```
+    ```
  To install librealsense2 follow the steps mentioned in [librealsense2 installation](https://github.com/realsenseai/librealsense/blob/master/doc/distribution_linux.md)
 
 ## Tested Environment

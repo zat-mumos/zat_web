@@ -41,7 +41,7 @@ The steps required to build and source the workspace are provided in the games p
 
 ## Runing the Pipeline
 
-For more information on running the pipeline for this scenario, refer to Section **<< Link to Camera Pipeline >>** 
+For more information on running the pipeline for this scenario, refer to [Section: Camera Pipeline](../../pipeline/game/_index.md)
 
 Once all components are running, the pipeline is fully operational. Students can interact with the game through the browser interface, while teachers monitor and manage sessions through the control panel.
 

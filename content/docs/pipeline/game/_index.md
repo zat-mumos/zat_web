@@ -34,7 +34,7 @@ ROS 2 Humble serves as the middleware for communication between the different co
 
 ### zat_ros2_msgs Installation
 
-[zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) contains the custom ROS 2 message definitions used by the Language Learning Game. You can download the repository as it is avilable in the release and move it to your workspace or you could git clone and build this repository in your ROS 2 workspace before running the game.
+[zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs) contains the custom ROS 2 message definitions used by the Language Learning Game. You can download the repository as it is avilable in the release and move it to your workspace or you could git clone and build this repository in your ROS 2 workspace before running the game.
 
 ### npm Installation
 
@@ -113,5 +113,5 @@ The list of ROS2 packagaes used in this pipeline includes:
 1. [zat_games](./docs/pipeline/Supported_Packages/zat_games.md)
 2. [zat_user_interface](./docs/pipeline/Supported_Packages/zat_user_interface.md)
 3. [zat_rag](./docs/pipeline/Supported_Packages/zat_rag.md)
-4. [zat_perception](./docs/pipeline/Supported_Packageszat_perception.md)
+4. [zat_perception](./docs/pipeline/Supported_Packages/zat_perception.md)
 5. [zat_servers](./docs/pipeline/Supported_Packages/zat_servers.md)

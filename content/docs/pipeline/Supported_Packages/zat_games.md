@@ -12,7 +12,7 @@ For the **zat_games** package the dependencies are listed below:
 - ROS2 Humble
 - zat_ros2_msgs
 
-To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](.game.md#####-3.1.1.1-ROS-2-Humble-Installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](./game.md#####-3.1.1.2-zat_ros2_msgs-Installation)
+To install the **ROS2 Humble** dependency follow the steps mentioned in [ROS2 Humble installation](docs/pipeline/game/#ros-2-humble-installation). And to install **zat_ros2_msgs** follow the steps mentioned in [zat_ros2_msgs installation](docs/pipeline/game/#zat_ros2_msgs-installation)
 
 ## Tested Environment
 
@@ -45,12 +45,12 @@ source install/setup.bash
 
 ## Usage
 As a ROS node:
-```console
+```bash
 ros2 run zat_games language_learning
 ```
 
 With ROS launch:
-```console
+```bash
 ros2 launch zat_games language_learning.py
 ```
 

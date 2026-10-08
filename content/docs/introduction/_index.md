@@ -23,13 +23,13 @@ MuMoS is released under the [GPL License](https://www.gnu.org/licenses/gpl-3.0.e
 
 ## Quick Links
 - [Pipeline](../pipeline/_index.md)
-- [System Setup](../system-setup/_index.md)
+- [Setting Up the System](../system-setup/_index.md)
 - Sensor-specific usage:
-	- [eSense](../pipeline/supported_packages/zat_wearables/esense_pkg.md)
-	- [Xsens Movella DOT](../pipeline/supported_packages/zat_wearables/movella_pkg.md)
-	- [EmotiBit](../pipeline/supported_packages/zat_wearables/emotibit_sdk.md)
-	- [OpenBCI](../pipeline/supported_packages/zat_wearables/openbci_pkg.md)
-- [SROS Setup](../sros/_index.md)
+	- [eSense](../pipeline/Supported_Packages/ZAT%20Wearables/esense_pkg.md)
+	- [Xsens Movella DOT](../pipeline/supported_packages/ZAT%20Wearables/movella_pkg.md)
+	- [EmotiBit](../pipeline/supported_packages/ZAT%20Wearables/emotibit_sdk.md)
+	- [OpenBCI](../pipeline/supported_packages/ZAT%20Wearables/openbci_pkg.md)
+- [SROS Setup](../sros/sros.md)
 - [Contributions](../contributing/_index.md)
 
 

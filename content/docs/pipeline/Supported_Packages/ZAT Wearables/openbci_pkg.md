@@ -7,7 +7,7 @@ bookCollapseSection: false
 # ROS2 package: openbci_pkg
 
 
-The **openbci_pkg** is the ROS2 package that integrates the OpenBCI sensors to the SensorKoffer. 
+The **openbci_pkg** is the ROS2 package that integrates the OpenBCI sensors to the SensorKoffer. It is included in the [consor](https://github.com/zat-mumos/consor) repository.
 
 
 ## Hardware Setup
@@ -17,7 +17,7 @@ The SensorKoffer communicates with the OpenBCI sensors using BrainFlow. The data
 
 ## Requirements & Dependencies
 
-The custom ROS messages required by the *openbci_pkg* are contained in the [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs.git) repository. This is included in the releases. Another dependency is [BrainFlow](https://brainflow.org/) which enables the system to connect to the OpenBCI sensor. The documentation for Brainflow can be found on [BrainFlow's Documentation](https://brainflow.readthedocs.io/en/stable/index.html) webpage. OpenBCI sensor also requires a Bluetooth Low Energy (BLE) Dongle to find and recognize the system to connect to. 
+The custom ROS messages required by the *openbci_pkg* are contained in the [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs.git) repository. This is included in the releases. Another dependency is [BrainFlow](https://brainflow.org/) which enables the system to connect to the OpenBCI sensor. The documentation for Brainflow can be found on [BrainFlow's Documentation](https://brainflow.readthedocs.io/en/stable/index.html) webpage. OpenBCI sensor also requires a Bluetooth Low Energy (BLE) Dongle to find and recognize the system to connect to. 
 
 1. zat_ros2_msgs
 2. BrainFlow
@@ -39,12 +39,12 @@ python -m pip install brainflow
 
 ### Sensor Setup
 
-Connect the sensor as mentioned in the previous **<< link to Section (III. Sensors) >>**.
+Set up the sensor as mentioned on the [Openbci](../../../sensors/openbci.md) page in the [Sensors](../../../sensors/_index.md) section.
 
 
 ### Run the 'openbci_pkg' package
 
-- Build the workspace as mentioned in **<< link to Section: Building the workspace >>**
+- Build the workspace as mentioned [here](docs/pipeline/combined_pipeline/#building-the-workspace)
 - Run the launch file
     ```
     ros2 launch openbci_pkg launch.py

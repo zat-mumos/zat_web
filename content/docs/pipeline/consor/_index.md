@@ -17,10 +17,10 @@ All supported sensors have a publisher that publishes the sensor data to specifi
 ## Requirements & Dependencies
 
 The Sensorkoffer is tested with [ROS2 Humble](https://docs.ros.org/en/humble/index.html). It can be installed using instructions from the [Installation](https://docs.ros.org/en/humble/Installation.html) page on the official ROS2 Humble documentation.
-Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs) which contains custom ROS messages that are utlilised by consor. 
+Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs) which contains custom ROS messages that are utlilised by consor. 
 
 1. ROS2 Humble ([Installation Instructions](https://docs.ros.org/en/humble/Installation.html))
-2. [zat_ros2_msgs](https://git.inf.h-brs.de/zat-rhein-ruhr/zat-prototype-demo/zat_ros2_msgs)
+2. [zat_ros2_msgs](https://github.com/zat-mumos/zat_ros2_msgs)
 
 
 ## Setting up ROS workspace & downloading repositories
@@ -99,7 +99,7 @@ ros2 topic list
 ros2 topic echo  <ROS2 topic name>
 ```
 
-To visualise the data published, UI will have to be run. This is part of the wearable pipeline which is described in detail in the [launcher](../launcher/zat_launchers.md) section.
+To visualise the data published, UI will have to be run. This is part of the wearable pipeline which is described in detail in the [launcher](../Supported_Packages/zat_launchers.md) section.
 
 # Supported Sensors & ROS2 packages
 

@@ -7,7 +7,7 @@ weight: 5
 
 The Saver Panel is the recording control centre of the Session Manager. From here you can **select which ROS topics to record** and **start or stop a recording session**.
 
-{{< figure src="/images/SaverPanel.jpg" alt="Saver Panel" >}}
+{{< figure src="/images/SaverPanel.png" alt="Saver Panel" >}}
 
 
 ---

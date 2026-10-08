@@ -7,7 +7,7 @@ bookCollapseSection: false
 # ROS2 package: [zat_user_interface](https://github.com/zat-mumos/zat_user_interface.git)
 This package maintains the front end part of the game pipeline. It includes to pages **control panel** webpage **Game Interface** webpage. 
 
-#### 3.2.2.1 Dependencies
+## Dependencies
  - npm package
 
  To install the npm package dependency:
@@ -16,12 +16,12 @@ This package maintains the front end part of the game pipeline. It includes to p
  sudo apt install npm
  ```
 
-#### 3.2.2.2. Tested Environment
+## Tested Environment
 
 - Ubuntu 22.04 + ROS2 Humble
 - Python 3.8 or higher
 
-#### 3.2.2.3. Installation
+## Installation
 
 To clone the repository
 
@@ -32,7 +32,7 @@ cd zat_ws/src
 git clone https://github.com/zat-mumos/zat_user_interface.git
 ```
 
-#### 3.2.2.4. Server Configuration
+## Server Configuration
 
 This project uses a centralized configuration system to manage the server address. The configuration file is in: `control_panel/src/configs/config.js` and `language_learning/src/configs/config.js`.
 Default Configuration (Local Development):
@@ -57,7 +57,7 @@ export const SERVER_CONFIG = {
 > For local development you can set it to localhost.
 > **Always include http:// in the URL.**
 
-#### 3.2.2.5. Server Configuration (Ubuntu)
+## Server Configuration (Ubuntu)
 
 If you are using Ubuntu system make sure to all port 5000 through the firewall:
 ```
@@ -66,9 +66,9 @@ sudo ufw status
 
 ```
 
-#### 3.2.2.6 Usage
+## Usage
 
-##### 3.2.2.6.1 For control pannel
+### For control pannel
 1. Navigate to the control panel directory
 ```
 cd src/zat_user_interface/control_panel/
@@ -82,7 +82,7 @@ npm install
 npm start
 ```
 
-##### 3.2.2.6.2 For language learning game interface
+### For language learning game interface
 1. Navigate to the control panel directory
 ```
 cd src/zat_user_interface/language_learning/

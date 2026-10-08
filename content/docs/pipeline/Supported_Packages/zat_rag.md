@@ -16,17 +16,17 @@ This package includes Retrieval-Augmented Generation for language learning scena
  
  To install **zat_ros2_msgs** follow theses steps:
  
- Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
+ - Move the **zat_ros2_msgs** package to the src folder from the downloaded release or Git clone with the comand bellow:
  
- ```
- # navigate to work space
- cd $HOME
- cd zat_ws/src
+    ```
+    # navigate to work space
+    cd $HOME
+    cd zat_ws/src
 
- # git clone the package
- git clone https://github.com/zat-mumos/zat_ros2_msgs.git
- 
- ```
+    # git clone the package
+    git clone https://github.com/zat-mumos/zat_ros2_msgs.git
+    
+    ```
 
 
  ## Tested Environment
@@ -56,7 +56,8 @@ cd zat_ws/src/zat_rag
 pip install -r requirements.txt
 
 ```
-To run the zat_rag package we require the PostgreSQL server (the database) and Olama server (the llm). Currently a PostgreSQL server and an olama server is being hosted under 10.20.118.86 (available from the HBRS lab network). For passwords which needs to be update in the config.py file. Ask the maintainers for the password. If the server is not available please follow the steps in PostgreSQL server and Olama server installation. if servers are avilable please skip to  Build and source the workspace
+To run the zat_rag package we require the PostgreSQL server (the database) and Olama server (the llm). Currently a PostgreSQL server and an olama server is being hosted under 10.20.118.86 (available from the HBRS lab network). For passwords which needs to be update in the config.py file. Ask the maintainers for the password. If the server is not available please follow the steps in PostgreSQL server and Olama server installation. if servers are avilable please skip to  [Build and source the workspace](docs/pipeline/Supported_Packages/zat_rag/#build-and-source-the-workspace)
+
 ## PostgreSQL server and Olama server
 The zat_rag package requires two external services:
 
@@ -76,7 +77,7 @@ The required server credentials must be configured in the config.py. Contact the
 
 ### If the Servers Are Available
 
-If the PostgreSQL and Ollama servers at 10.20.118.86 are available, skip the server installation sections and continue directly to [Build and Source the Workspace](#3234-build-and-source-the-workspace)
+If the PostgreSQL and Ollama servers at 10.20.118.86 are available, skip the server installation sections and continue directly to [Build and Source the Workspace](docs/pipeline/Supported_Packages/zat_rag/#build-and-source-the-workspace)
 
 
 ### If the Servers Are Not Available

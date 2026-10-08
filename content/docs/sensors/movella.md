@@ -30,7 +30,9 @@ Our setup consist on connecting the Movella Dot sensors through Bluetooth to a P
 - If the sensors are kept static for more than 10 minutes, the sensors will enter in "power saving mode" (LED turns off) and stop streaming. Press the power button or shake it to wake it up.
 
 
-Further information related to Movella DOT sensors is provided in the [XSens Documentation](https://www.xsens.com/support/software-documentation). To find the manual scroll down to the "Xsens DOT" documentation and click the download in the subsection "Xsens DOT user manual". This document contains specifications, and detailed information to get started with the sensors.
+Further information related to Movella DOT sensors is provided in the [XSens Documentation](https://www.xsens.com/support/software-documentation). 
+{{<figure src="/images/MovellaUserManual.png" alt="Webpage for Movella User Manual">}}
+To find the manual scroll down to the "Xsens DOT" documentation and click the download in the subsection "Xsens DOT user manual". This document contains specifications, and detailed information to get started with the sensors.
 
 
 ## Integration to the SensorKoffer pipeline
