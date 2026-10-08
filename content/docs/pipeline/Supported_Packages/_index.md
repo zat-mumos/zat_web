@@ -15,5 +15,6 @@ This section provides detailed information on running individual packages within
 | [zat_games](./zat_games.md) | Quiz logic and scoring for the language-learning game |
 | [zat_perception](./zat_perception.md) | Face features, pose, emotion, and engagement estimation |
 | [zat_servers](./zat_servers.md) | HTTP server, ROS1↔ROS2 bridge, and proxy node |
+| [zat_stress](./zat_stress.md) | Extract features, predict/infer labels & get responses for these predictions|
 | [zat_user_interface](./zat_user_interface.md) | Control panel and language-learning game front ends |
 | [zat_rag](./zat_rag.md) | Retrieval-augmented feedback on learner answers |

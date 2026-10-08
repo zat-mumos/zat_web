@@ -113,7 +113,7 @@ Each sensor supported by the Sensorkoffer has a ROS2 package. The data acquired 
 | Movella | [movella_pkg](./docs/pipeline/Supported_Packages/ZAT-Wearables/movella_pkg.md) |
 
 
-Refer to the respective sections for instructions on installation and usage.
+Refer to the respective sections for instructions on installation and usage. The EmotiBit sensor in combination with [zat_stress](../Supported_Packages/zat_stress.md) package, can be used for stress detection and prediction.
 
 
 # Troubleshooting

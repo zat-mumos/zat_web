@@ -28,7 +28,7 @@ ros2 launch session_manager session_manager.launch.py
 ### Step 2 — Launch the UI
 
 Navigate to respective directory:
-cd src/zat_user_interface/control_panel/
+`cd src/zat_user_interface/control_panel/`
 
 
 Then run:

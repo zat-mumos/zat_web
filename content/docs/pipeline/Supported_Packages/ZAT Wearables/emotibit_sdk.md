@@ -47,11 +47,11 @@ python -m pip install brainflow
 
 ### Sensor Setup
 
-Connect the sensor as mentioned in the previous **<< link to Section (III. Sensors) >>**.
+Connect the sensor as mentioned on the [Emotibit](../../../sensors/emotibit.md) page in the [Sensors](../../../sensors/_index.md) section.
 
 ### Run the 'emotibit_sdk' package
 
-- Build the workspace as mentioned in **<< link to Section: Building the workspace >>**
+- Build the workspace as mentioned [here](docs/pipeline/consor/#building-the-workspace)
 - Run the launch file
     ```
     ros2 launch emotibit_sdk launch.py
@@ -60,6 +60,27 @@ Connect the sensor as mentioned in the previous **<< link to Section (III. Senso
 > [!NOTE]
 > 
 > Ensure that the EmotiBit sensors and the Linux system(s) are all connected to the same WiFi network. 
+
+<details>
+
+<summary> Running the stress detection pipeline </summary>
+
+The Emotibit sensors (using the *emotibit_sdk* package) in combination with *[zat_stress](../zat_stress.md)* package can be used to detect stress and predict labels. <br>
+In separate terminals run, 
+
+1. To extract features, run
+    ```
+    ros2 run zat_stress extract_features
+    ```
+2. To infer/predict labels, run
+    ```
+    ros2 run zat_stress predict_labels
+    ```
+3. To get responses based on predictions, run
+    ```
+    ros2 run zat_stress get_response
+    ```
+</details>
 
 
 In case of any issues, try troubleshooting. Some troubleshooting steps are mentioned in [Troubleshooting EmotiBit](#troubleshooting-emotibit) section.

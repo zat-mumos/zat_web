@@ -19,7 +19,7 @@ Our development offers:
 - **Accessibility:** ensures open-source available for community use
 
 ## Licence Information
-MuMoS is released under the [GPL License](https://www.gnu.org/licenses/gpl-3.0.en.html). You are free to use, modify, and distribute this software in accordance with the license terms.
+MuMoS is released under the [GPL license version 3 of the License, or (at your option) any later version](https://www.gnu.org/licenses/gpl-3.0.en.html). You are free to use, modify, and distribute this software in accordance with the license terms.
 
 ## Quick Links
 - [Pipeline](../pipeline/_index.md)

@@ -20,7 +20,7 @@ The custom ROS messages required by the *esense_pkg* are contained in the [zat_r
 
 Moreover, LSL requires WiFi connectivity to communicate between the linux system and the Android device. Hence, it is imperative that the Android device and the linux system are both connected to the same WiFi/Network.
 
-The **eSense for ZAT** application must be installed on the Android device.
+The **eSense SDK (ZAT)** application must be installed on the Android device.
 
 1. Android device with eSense application
 2. WiFi/Network connectivity
@@ -144,7 +144,7 @@ ros2 launch esense_pkg launch.py
 
 If the liblsl library was installed using the source code, there are no additional steps to take care of. The ROS2 package can be run directly using the following steps:
 - Open a terminal
-- Build the workspace as mentioned in **<< link to Section: Building the workspace >>**
+- Build the workspace as mentioned [here](docs/pipeline/consor/#building-the-workspace)
 - Run the launch file
     ```
     ros2 launch esense_pkg launch.py
@@ -202,7 +202,7 @@ The name of the Android application that is installed on the Android device is *
     </details>
 
 
-3. Click on '**START SAMPLING**' to start sampling the data. If the sampling does not start, then refer to the <**<< link to 'Troubleshooting eSense section' >>**> for possible issues and solutions.
+3. Click on '**START SAMPLING**' to start sampling the data. If the sampling does not start, then refer to the [Troubleshooting Section](docs/pipeline/Supported_Packages/ZAT-Wearables/esense_pkg/#troubleshooting-esense) for possible issues and solutions.
 
 {{<figure src="/images/esenseApplication5.jpg" alt="eSense application (start sampling)">}}
 
