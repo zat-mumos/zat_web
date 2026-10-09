@@ -25,7 +25,7 @@ Another dependency to ensure consor runs as expected is [zat_ros2_msgs](https://
 
 ## Setting up ROS workspace & downloading repositories
 
-Here are the instructions to set up the ROS workspace for the pipeline and download repositories that are required to run *ONLY* consor. 
+Here are the instructions to set up the ROS workspace for the pipeline and download repositories that are required to run the wearable pipeline. 
 <br><br>
 Start by downloading the latest release from the **<< release_link >>**. 
 <br>
@@ -57,35 +57,59 @@ cd zat_ws
 source /opt/ros/humble/setup.bash
 
 # build the workspace
-colcon build --packages-select emotibit_sdk esense_pkg openbci_pkg movella_pkg
+colcon build
 
 # source the workspace
 source install/setup.bash
 ```
 
-## Run the packages in consor repository
+## Running the pipeline
 
-In separate terminals run the following commands:
+There are 2 ways to run this pipeline.
+1. Using only the consor repository packages
+    <details>
+    <summary> Run each package in CONSOR separately </summary>
 
-```
-# Launch ROS2 package for esense sensors
-ros2 launch esense_pkg launch.py
-```
+        In separate terminals run the following commands:
 
-```
-# Launch ROS2 package for emotibit sensors
-ros2 launch emotibit_sdk launch.py
-```
+        ```
+        # Launch ROS2 package for esense sensors
+        ros2 launch esense_pkg launch.py
+        ```
 
-```
-# Launch ROS2 package for movella sensors
-ros2 launch movella_pkg launch.py
-```
+        ```
+        # Launch ROS2 package for emotibit sensors
+        ros2 launch emotibit_sdk launch.py
+        ```
 
-```
-# Launch ROS2 package for openbci sensors
-ros2 launch openbci_pkg launch.py
-```
+        ```
+        # Launch ROS2 package for movella sensors
+        ros2 launch movella_pkg launch.py
+        ```
+
+        ```
+        # Launch ROS2 package for openbci sensors
+        ros2 launch openbci_pkg launch.py
+        ```
+    </details>
+
+2. Using the wearable launch file
+
+    <details>
+    <summary> Run all packages by using a single file </summary>
+
+    ```
+    ros2 launch zat_launcher wearable_sensor_launch.py
+    ```
+
+    This command can also be run with SROS. It is a DDS-Security built into ROS 2. Enabling it authenticates and encrypts traffic between nodes. To know more about SROS, go to [Section: SROS](../../sros/sros.md).
+
+    ```
+    # with SROS enabled
+    ros2 launch zat_launcher wearable_sensor_launch.py security:=true
+    ```
+    </details>
+
 
 This will launch all the ROS2 nodes for acquiring and publishing sensor data. Assuming that the sensors are all connected to the system, the sensor data will be published to the specific ROS2 topics. This can be checked by running the commands:
 
@@ -99,7 +123,25 @@ ros2 topic list
 ros2 topic echo  <ROS2 topic name>
 ```
 
-To visualise the data published, UI will have to be run. This is part of the wearable pipeline which is described in detail in the [launcher](../Supported_Packages/zat_launchers.md) section.
+To visualise the data published, UI will have to be run. In separate terminals, run the following commands:
+
+```bash
+cd $HOME
+cd zat_ws
+source install/setup.bash
+cd src/zat_servers/zat_http_server/src
+python -m zat_http_server.app
+```
+
+```bash
+cd $HOME
+cd zat_ws
+source install/setup.bash
+cd src/zat_user_interface/control_panel
+npm start
+```
+
+Refer to the [Supported Packages: zat_launcher](../Supported_Packages/zat_launchers.md) for more information.
 
 # Supported Sensors & ROS2 packages
 
