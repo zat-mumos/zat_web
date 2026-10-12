@@ -27,6 +27,21 @@ ros2 launch session_manager session_manager.launch.py
 
 ### Step 2 — Launch the UI
 
+In order to launch the GUI, npm should be installed.
+To see the version of npm and verify it’s installed on the system:
+```bash
+$ npm --version
+or
+$ npm -v
+```
+
+To install npm on Ubuntu, Debian, and Linux Mint:
+```bash
+$ sudo apt install npm
+OR
+$ sudo apt install npm nodejs
+```
+
 Navigate to respective directory:
 `cd src/zat_user_interface/control_panel/`
 
