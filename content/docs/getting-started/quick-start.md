@@ -16,8 +16,7 @@ ZAT MuMoS includes implementation of mutliple pipelines. Follow the instructions
 ## Launching the app
 ### Step 1 — Start the Backend
 
-Make sure your backend server is running before opening the UI. All sensor data and recording commands flow through it.
-
+To launch the backend:
 ```bash
 # Example — replace with your actual backend start command
 ros2 launch session_manager session_manager.launch.py
@@ -58,7 +57,9 @@ npm install --force
 
 ### Starting
 
-Go to the respective directory and run:
+**Make sure your backend server is running before opening the UI. All sensor data and recording commands flow through it.**
+
+To launch the GUI, go to the respective directory and run:
 ```bash
 npm start
 ```
