@@ -232,7 +232,7 @@ If running the wearable pipeline, navigate to `control panel`
 cd zat_ws/src/zat_user_interface/control_panel
 ```
 
-or, if running the camera pipeline, navigate to `language_learning` 
+or, if running the camera pipeline, navigate to `language_learning` and `control panel`
 ```
 cd zat_ws/src/zat_user_interface/language_learning
 ```
@@ -250,6 +250,10 @@ The UI reads the backend server address from a configuration file located at:
 ```
 src/configs/config.js
 ```
+
+The **backend** in this project refers to the server-side components that provide functionality to the user interface (UI). For example, [zat_servers](../pipeline/Supported_Packages/zat_servers.md) includes `zat_http_server`, which enables communication between the UI and the pipeline through HTTP requests. The UI uses the backend URL to connect to the appropriate server.
+
+Configure BASE_URL with the IP address of the computer running the relevant server and the port on which it listens. If the UI and server run on the same computer, use localhost; otherwise, use the server computer's network IP address. Check the server's startup logs or configuration to determine the correct port.
 
 Open this file and set `BASE_URL` to point to your running backend instance:
 

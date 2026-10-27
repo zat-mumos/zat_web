@@ -96,6 +96,53 @@ colcon build
 ```bash
 source install/setup.bash
 ```
+## Running the Pipeline
+
+### 1. To run the pipeline follow the bellow commands:
+
+```bash
+# To launch the pipeline
+
+ros2 launch zat_launcher camera_sensor_launch.py
+```
+
+### 2. To start the backend
+
+```bash
+cd $HOME
+cd zat_ws/src/zat_http_server/src/zat_http_server
+python app.py
+```
+
+### 2. To start the control panel webpage:
+```bash
+cd $HOME
+cd zat/src/zat_user_interface/control_panel/
+
+# Run install only if running the first time
+
+npm install
+
+# To launch the control panel webpage
+
+npm start
+
+```
+### 3. To start the student's language learning webpage:
+
+```bash
+cd $HOME
+cd zat/src/zat_user_interface/language_learning/
+
+# Run install only if running the first time
+
+npm install
+
+# To launch the language learning webpage
+
+npm start
+
+```
 
 ## Game Scenario
 To learn how to play the language learning game and navigate the frontend during gameplay, read the [Language learning game scenario](./docs/scenarios/language_learning_scenario/_index.md)
