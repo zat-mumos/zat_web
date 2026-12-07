@@ -15,9 +15,20 @@ A real-time sensor monitoring and recording interface.
 
 ## Download
 
-| Version | Date        | Source | Build |
-|---|-------------|---|---|
-| **v1.0.0** *(latest)* | 2026-06-015 | [⬇ .zip](/downloads/session-manager-v1.0.0-source.zip) | [⬇ .zip](/downloads/session-manager-v1.0.0-build.zip) |
+| Version | Date        | Source                                       | Signature                                                     |
+|---|-------------|----------------------------------------------|---------------------------------------------------------------|
+| **v1.0.0** *(latest)* | 2026-06-015 | [⬇ zat-mumos-1.0.tar.gz](/downloads/zat-mumos-1.0.tar.gz) | [⬇ mumos-1.0.tar.gz.sig](/downloads/zat-mumos-1.0.tar.gz.sig) |
+
+---
+## Verification
+
+ - You can download our **public key** from here: [⬇ Public Key](/downloads/zat-mumos.key).
+ - Run the following commands where you have download the files:
+```bash
+gpg --import zat-mumos.key
+gpg --verify <release-file>.sig
+```
+- Replace ‘<release-file>.sig’ with the name of the signature file you downloaded.
 
 ---
 

@@ -1,12 +1,12 @@
 # ZAT Website
 
-# 1. Clone
+# 1. Clone the repository.
 ```
 git clone git@git.inf.h-brs.de:zat-rhein-ruhr/zat-prototype-demo/zat_web.git
 cd zat_web/
 ```
 
-# 2. Install Hugo (if not already installed)
+# 2. Install Hugo (if not already installed).
 # macOS
 ```
 brew install hugo
@@ -16,23 +16,30 @@ brew install hugo
 ```
 choco install hugo-extended
 ```
-# Linux
+# Ubuntu Linux
 ```
 sudo snap install hugo
 ```
 
-# 4. Serve locally
+# 3. Serve the site locally.
 ```
 hugo server
 ```
 
-Make sure:
-1. You need Hugo extended version (the book theme requires it — regular Hugo won't work)
-2. Run hugo server from the root of the repo, not inside the theme folder
+Run hugo server from the root of the repo, not inside the theme folder.
 
-**So a good sanity check command to tell them to run first:
-bash**
+Make sure you have Hugo extended version since the book theme requires it.
+
 ```
 hugo version
 ```
-should say "hugo extended" somewhere in the output
+Running the above command should print "hugo extended" somewhere in the output.
+
+The 'hugo-book' theme in the 'themes' directory by Alex Shpak is under the MIT License.
+
+The files under the 'assets' and 'content' directories are under
+Creative Commons Attribution-ShareAlike 4.0 International.
+
+Any other files are under the GNU General Public License version 3 or later.
+
+See the 'LICENSES' directory for the conditions of these licenses.
